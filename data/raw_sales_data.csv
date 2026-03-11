@@ -1,0 +1,1011 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price,Customer_Segment
+ORD-1000,2024-02-02 05:00:00,Middle East,Furniture,Chair,2,570.62,Corporate
+ORD-1001,2024-01-20 13:00:00,Europe,Apparel,Dress,7,1016.34,Corporate
+ORD-1002,2023-04-19 09:00:00,Latin America,furniture,Sofa,7,50.16,Consumer
+ORD-1003,2023-01-16 22:00:00,Europe,ELECTRONICS,Headphones,7,1123.41,Corporate
+ORD-1004,2023-03-11 05:00:00,Latin America,Garments,Jacket,6,466.75,Consumer
+ORD-1005,2024-01-12 07:00:00,Latin America,Groceries,Milk,5,30.32,Corporate
+ORD-1006,2023-12-17 01:00:00,Asia-Pacific,electronics,Tablet,5,47.76,Home Office
+ORD-1007,2023-01-11 06:00:00,Asia-Pacific,furniture,Chair,3,474.91,Consumer
+ORD-1008,2023-07-22 00:00:00,Latin America,Clothing,Jacket,8,148.31,Home Office
+ORD-1009,2023-12-08 22:00:00,Middle East,ELECTRONICS,Smartwatch,7,326.73,Corporate
+ORD-1010,2024-01-07 12:00:00,Middle East,Beauty,Perfume,7,941.69,Consumer
+ORD-1011,2023-07-04 13:00:00,Asia-Pacific,Furniture,Desk,9,737.81,Home Office
+ORD-1012,2023-07-04 17:00:00,Asia-Pacific,Groceries,Snacks,8,606.2,Corporate
+ORD-1013,2023-02-19 15:00:00,Europe,Garments,Dress,9,613.79,Corporate
+ORD-1014,2023-12-02 14:00:00,Latin America,Food,Milk,5,772.39,Corporate
+ORD-1015,2023-07-28 02:00:00,Asia-Pacific,furniture,Sofa,3,373.46,Corporate
+ORD-1016,2023-03-06 22:00:00,Asia-Pacific,Furniture,Lamp,5,759.74,Consumer
+ORD-1017,2023-01-20 00:00:00,Asia-Pacific,Beauty,Lipstick,9,679.0,Home Office
+ORD-1018,2023-12-11 22:00:00,Asia-Pacific,Garments,Jacket,8,876.32,Corporate
+ORD-1019,2023-04-10 01:00:00,Latin America,furniture,Desk,5,63.59,Corporate
+ORD-1020,2023-11-22 01:00:00,Middle East,Garments,Dress,9,331.95,Corporate
+ORD-1021,2023-05-22 15:00:00,North America,Electronics,Headphones,3,889.01,Consumer
+ORD-1022,2023-03-22 14:00:00,Asia-Pacific,Garments,Jeans,1,777.78,Corporate
+ORD-1023,2023-01-06 18:00:00,Asia-Pacific,Beauty,Shampoo,10,130.34,Corporate
+ORD-1024,2023-01-31 22:00:00,Middle East,Garments,Sneakers,9,776.32,Corporate
+ORD-1025,2023-07-27 00:00:00,North America,Clothing,T-Shirt,2,526.4,Home Office
+ORD-1026,2023-11-08 01:00:00,Latin America,Groceries,Snacks,2,493.94,Consumer
+ORD-1027,2024-01-28 18:00:00,North America,Apparel,T-Shirt,2,838.47,Corporate
+ORD-1028,2023-12-17 17:00:00,Latin America,Apparel,T-Shirt,1,345.81,Corporate
+ORD-1029,2023-09-13 12:00:00,Europe,ELECTRONICS,Smartwatch,6,46.42,Consumer
+ORD-1030,2023-02-10 15:00:00,North America,electronics,Smartphone,6,1047.61,Consumer
+ORD-1031,2023-10-07 16:00:00,Middle East,Electronics,Tablet,4,790.57,Consumer
+ORD-1032,2024-01-11 14:00:00,Middle East,Groceries,Cereal,8,822.68,Corporate
+ORD-1033,2023-05-01 19:00:00,Middle East,ELECTRONICS,Tablet,5,698.94,Consumer
+ORD-1034,2023-07-10 07:00:00,Europe,Furniture,Lamp,4,1198.78,Consumer
+ORD-1035,2024-01-30 06:00:00,,Food,Coffee,7,1059.34,Home Office
+ORD-1036,2023-05-20 02:00:00,Latin America,furniture,Desk,8,776.41,Consumer
+ORD-1037,2023-01-30 08:00:00,Middle East,furniture,Sofa,10,379.92,Home Office
+ORD-1038,2023-07-07 13:00:00,Asia-Pacific,electronics,Laptop,1,596.18,Consumer
+ORD-1039,2024-01-03 01:00:00,Asia-Pacific,Food,Milk,1,1142.43,Consumer
+ORD-1040,2023-02-14 22:00:00,Middle East,Food,Snacks,1,763.9,Home Office
+ORD-1041,2023-08-19 12:00:00,Asia-Pacific,Furniture,Bookshelf,10,124.53,Home Office
+ORD-1042,2023-08-26 05:00:00,Middle East,Electronics,Smartphone,4,211.89,Corporate
+ORD-1043,2023-01-10 15:00:00,Middle East,electronics,Smartwatch,1,1187.84,Home Office
+ORD-1044,2023-02-19 03:00:00,Middle East,furniture,Chair,2,510.99,Corporate
+ORD-1045,2023-06-27 09:00:00,Middle East,Furniture,Bookshelf,10,716.36,Home Office
+ORD-1046,2023-02-07 11:00:00,Middle East,Beauty,Moisturizer,10,501.47,Corporate
+ORD-1047,2024-01-01 11:00:00,,Clothing,Jacket,10,1031.89,Corporate
+ORD-1048,2023-07-15 10:00:00,Europe,Apparel,Jacket,1,931.45,Corporate
+ORD-1049,2023-04-03 09:00:00,Europe,Health & Beauty,Shampoo,10,46.33,Home Office
+ORD-1050,2024-01-31 20:00:00,Europe,ELECTRONICS,Headphones,5,204.0,Consumer
+ORD-1051,2023-06-13 21:00:00,Asia-Pacific,Apparel,Sneakers,3,778.59,Consumer
+ORD-1052,2024-01-26 14:00:00,Latin America,furniture,Desk,3,209.5,Consumer
+ORD-1053,2023-10-04 22:00:00,Europe,Health & Beauty,Moisturizer,7,1149.84,Corporate
+ORD-1054,2023-04-11 17:00:00,Middle East,Furniture,Bookshelf,4,,Consumer
+ORD-1055,2023-03-23 23:00:00,North America,Apparel,Dress,10,871.13,Home Office
+ORD-1056,2023-07-01 20:00:00,North America,Health & Beauty,Lipstick,7,861.08,Corporate
+ORD-1057,2023-08-22 10:00:00,North America,Garments,Jacket,5,750.21,Home Office
+ORD-1058,2023-06-30 22:00:00,Europe,Health & Beauty,Moisturizer,1,963.61,Home Office
+ORD-1059,2023-01-08 20:00:00,Latin America,ELECTRONICS,Headphones,10,448.56,Consumer
+ORD-1060,2023-01-02 21:00:00,Middle East,ELECTRONICS,Tablet,9,31.97,Consumer
+ORD-1061,2023-01-07 19:00:00,Europe,Food,Coffee,4,391.37,Home Office
+ORD-1062,2023-01-18 03:00:00,Europe,Electronics,Smartphone,2,174.52,Home Office
+ORD-1063,2023-12-13 23:00:00,Middle East,Beauty,Shampoo,1,1190.11,Home Office
+ORD-1064,2023-02-15 22:00:00,Europe,furniture,Sofa,4,704.28,Corporate
+ORD-1065,2023-09-19 11:00:00,Middle East,Food,Cereal,2,505.52,Consumer
+ORD-1066,2023-02-26 15:00:00,North America,Beauty,Moisturizer,1,125.76,Home Office
+ORD-1067,2023-01-17 09:00:00,Latin America,Clothing,Jacket,2,712.36,Consumer
+ORD-1068,2023-07-02 15:00:00,Middle East,furniture,Sofa,3,441.41,Consumer
+ORD-1069,2023-03-26 07:00:00,North America,furniture,Lamp,3,103.29,Consumer
+ORD-1070,2023-12-29 14:00:00,Asia-Pacific,Garments,T-Shirt,10,1116.8,Home Office
+ORD-1071,2023-09-30 21:00:00,Europe,electronics,Headphones,2,824.32,Home Office
+ORD-1072,2023-01-06 10:00:00,North America,Garments,Sneakers,9,1170.77,Corporate
+ORD-1073,2023-05-04 04:00:00,North America,Beauty,Perfume,7,995.63,Consumer
+ORD-1074,2024-01-16 08:00:00,Middle East,Garments,Sneakers,1,391.16,Home Office
+ORD-1075,2023-11-26 06:00:00,Asia-Pacific,,Snacks,8,745.5,Corporate
+ORD-1076,2023-07-24 01:00:00,Europe,Apparel,Jeans,7,187.85,Home Office
+ORD-1077,2023-08-02 05:00:00,Latin America,Electronics,Smartwatch,2,1129.92,Home Office
+ORD-1078,2024-01-18 10:00:00,North America,Clothing,Jacket,4,,Corporate
+ORD-1079,2023-05-02 10:00:00,Middle East,Health & Beauty,Moisturizer,5,11.3,Home Office
+ORD-1080,2023-06-15 06:00:00,North America,Groceries,Cereal,2,714.64,Consumer
+ORD-1081,2023-08-08 06:00:00,Middle East,Electronics,Headphones,9,923.1,Corporate
+ORD-1082,2023-06-15 16:00:00,Latin America,Health & Beauty,Moisturizer,9,725.59,Corporate
+ORD-1083,2023-04-19 13:00:00,Europe,Health & Beauty,Perfume,1,306.9,Corporate
+ORD-1084,2023-09-06 09:00:00,Europe,Furniture,Desk,8,1110.57,Corporate
+ORD-1085,2023-12-15 20:00:00,Europe,Apparel,Sneakers,8,1110.18,Home Office
+ORD-1086,2023-01-02 01:00:00,Middle East,Food,Snacks,5,863.19,Consumer
+ORD-1087,2023-11-08 10:00:00,Middle East,ELECTRONICS,Smartwatch,10,1135.94,Home Office
+ORD-1088,2023-01-09 06:00:00,Europe,Health & Beauty,Moisturizer,3,263.93,Consumer
+ORD-1089,2023-06-20 04:00:00,Asia-Pacific,Food,Milk,9,967.14,Consumer
+ORD-1090,2023-06-14 07:00:00,Asia-Pacific,ELECTRONICS,Headphones,3,66.21,Consumer
+ORD-1091,2023-03-20 04:00:00,Europe,Garments,Jacket,9,69.69,Home Office
+ORD-1092,2023-06-05 22:00:00,North America,Food,Pasta,4,140.53,Corporate
+ORD-1093,2023-03-05 14:00:00,North America,ELECTRONICS,Headphones,8,524.23,Home Office
+ORD-1094,2023-01-01 21:00:00,Latin America,Furniture,Chair,6,273.96,Corporate
+ORD-1095,2023-12-09 09:00:00,North America,Garments,Jacket,3,151.67,Home Office
+ORD-1096,2023-02-02 03:00:00,Asia-Pacific,electronics,Smartwatch,10,222.77,Home Office
+ORD-1097,2023-01-28 11:00:00,North America,Beauty,Lipstick,10,75.99,Home Office
+ORD-1098,2023-08-07 00:00:00,Latin America,Food,Snacks,3,858.87,Corporate
+ORD-1099,2023-06-25 14:00:00,Asia-Pacific,ELECTRONICS,Laptop,8,934.52,Corporate
+ORD-1100,2023-02-23 18:00:00,Europe,ELECTRONICS,Tablet,7,897.45,Corporate
+ORD-1101,2023-08-16 04:00:00,Europe,furniture,Chair,1,496.03,Consumer
+ORD-1102,2024-01-25 22:00:00,North America,Groceries,Snacks,5,1177.1,Corporate
+ORD-1103,2023-07-28 22:00:00,Middle East,Groceries,Pasta,9,218.0,Consumer
+ORD-1104,2023-03-05 18:00:00,Latin America,Beauty,Sunscreen,3,,Corporate
+ORD-1105,2023-12-25 00:00:00,Middle East,Beauty,Lipstick,9,433.27,Home Office
+ORD-1106,2023-04-24 19:00:00,Middle East,electronics,Tablet,10,1194.84,Corporate
+ORD-1107,2024-01-06 16:00:00,Europe,Health & Beauty,Sunscreen,10,813.78,Home Office
+ORD-1108,2023-04-13 02:00:00,Asia-Pacific,Clothing,Jeans,5,1141.12,Consumer
+ORD-1109,2023-10-15 22:00:00,Asia-Pacific,Furniture,Chair,4,549.31,Consumer
+ORD-1110,2024-01-14 06:00:00,Latin America,Food,Pasta,7,250.66,Home Office
+ORD-1111,2024-01-17 10:00:00,Europe,Groceries,Snacks,5,140.58,Consumer
+ORD-1112,2023-06-17 16:00:00,North America,Clothing,Jeans,2,1194.68,Home Office
+ORD-1113,2023-03-04 13:00:00,Latin America,Food,Milk,6,436.11,Consumer
+ORD-1114,2023-06-15 22:00:00,Latin America,furniture,Bookshelf,10,291.1,Home Office
+ORD-1115,2023-10-16 04:00:00,North America,Clothing,T-Shirt,3,278.68,Consumer
+ORD-1116,2023-02-05 23:00:00,Middle East,Apparel,Jeans,7,715.06,Consumer
+ORD-1117,2023-12-01 18:00:00,Europe,Health & Beauty,Sunscreen,2,429.37,Consumer
+ORD-1118,2024-01-26 19:00:00,Middle East,Apparel,Jeans,8,597.11,Corporate
+ORD-1119,2023-10-10 20:00:00,Latin America,Electronics,Laptop,4,832.21,Consumer
+ORD-1120,2023-06-05 10:00:00,Europe,Groceries,Pasta,10,695.31,Corporate
+ORD-1121,2023-05-02 10:00:00,North America,Beauty,Perfume,7,1151.48,Home Office
+ORD-1122,2023-12-03 12:00:00,Latin America,Garments,Sneakers,7,922.18,Home Office
+ORD-1123,2023-09-07 21:00:00,Asia-Pacific,ELECTRONICS,Smartwatch,1,98.07,Home Office
+ORD-1124,2023-12-26 12:00:00,Latin America,Groceries,Snacks,1,731.64,Consumer
+ORD-1125,2023-12-22 20:00:00,Latin America,Food,Pasta,4,349.71,Home Office
+ORD-1126,2023-07-14 02:00:00,North America,Electronics,Headphones,1,616.29,Corporate
+ORD-1127,2023-04-07 03:00:00,Europe,furniture,Lamp,4,965.68,Home Office
+ORD-1128,2023-11-20 03:00:00,Asia-Pacific,Apparel,Jacket,7,226.84,Corporate
+ORD-1129,2023-03-17 18:00:00,Middle East,Garments,Jacket,9,860.23,Home Office
+ORD-1130,2023-12-03 17:00:00,Europe,Garments,Dress,2,92.26,Consumer
+ORD-1131,2023-05-04 13:00:00,North America,electronics,Smartphone,9,1143.78,Home Office
+ORD-1132,2024-01-18 00:00:00,North America,furniture,Lamp,3,463.38,Corporate
+ORD-1133,2023-11-10 07:00:00,Middle East,Furniture,Bookshelf,6,672.6,Corporate
+ORD-1134,2023-12-22 19:00:00,Middle East,Beauty,Sunscreen,8,,Consumer
+ORD-1135,2023-07-03 09:00:00,Middle East,Electronics,Headphones,5,113.42,Corporate
+ORD-1136,2023-09-08 20:00:00,Europe,Food,Coffee,5,465.35,Home Office
+ORD-1137,2023-12-06 23:00:00,Asia-Pacific,ELECTRONICS,Headphones,4,624.36,Consumer
+ORD-1138,2023-10-17 22:00:00,Latin America,Clothing,Dress,8,874.96,Consumer
+ORD-1139,2023-07-02 22:00:00,Asia-Pacific,Health & Beauty,Sunscreen,9,671.28,Home Office
+ORD-1140,2024-01-07 19:00:00,North America,electronics,Tablet,2,236.3,Home Office
+ORD-1141,2023-06-05 12:00:00,,electronics,Laptop,4,624.86,Consumer
+ORD-1142,2023-08-19 10:00:00,Latin America,Groceries,Cereal,6,59.78,Consumer
+ORD-1143,2023-07-13 05:00:00,Middle East,Garments,Dress,6,762.76,Corporate
+ORD-1144,2023-03-26 00:00:00,Middle East,Beauty,Shampoo,3,558.59,Consumer
+ORD-1145,2023-07-05 05:00:00,North America,Apparel,T-Shirt,9,201.92,Corporate
+ORD-1146,2023-07-07 22:00:00,Europe,ELECTRONICS,Tablet,2,1141.75,Consumer
+ORD-1147,2023-10-10 14:00:00,Europe,Groceries,Snacks,6,1061.58,Consumer
+ORD-1148,2023-09-02 05:00:00,Asia-Pacific,Health & Beauty,Lipstick,1,643.28,Consumer
+ORD-1149,2023-05-07 17:00:00,North America,Garments,Jeans,7,951.91,Home Office
+ORD-1150,2023-10-14 21:00:00,Middle East,Apparel,Dress,4,284.88,Consumer
+ORD-1151,2023-05-03 03:00:00,,Garments,Jeans,7,1089.08,Consumer
+ORD-1152,2023-09-05 10:00:00,Middle East,Clothing,Dress,10,871.3,Consumer
+ORD-1153,2023-10-24 03:00:00,Europe,ELECTRONICS,Headphones,4,525.12,Corporate
+ORD-1154,2023-07-11 04:00:00,North America,furniture,Bookshelf,3,1120.48,Home Office
+ORD-1155,2023-04-07 19:00:00,Europe,,Cereal,5,322.7,Consumer
+ORD-1156,2023-02-01 06:00:00,Asia-Pacific,Food,Snacks,3,966.46,Consumer
+ORD-1157,2023-04-16 00:00:00,Middle East,Apparel,Jeans,7,696.35,Home Office
+ORD-1158,2023-07-01 20:00:00,Middle East,furniture,Lamp,4,642.37,Consumer
+ORD-1159,2023-04-17 07:00:00,North America,Clothing,Jacket,4,786.19,Consumer
+ORD-1160,2023-10-30 16:00:00,Asia-Pacific,Clothing,T-Shirt,6,33.07,Home Office
+ORD-1161,2023-06-06 16:00:00,Asia-Pacific,ELECTRONICS,Tablet,2,392.99,Home Office
+ORD-1162,2023-01-26 04:00:00,North America,Groceries,Pasta,6,727.49,Corporate
+ORD-1163,2024-02-02 01:00:00,Latin America,Clothing,Dress,6,165.07,Consumer
+ORD-1164,2023-05-01 02:00:00,Latin America,Beauty,Sunscreen,3,766.32,Corporate
+ORD-1165,2024-01-15 11:00:00,Middle East,Garments,Jacket,4,832.77,Home Office
+ORD-1166,2023-07-24 07:00:00,Europe,Health & Beauty,Shampoo,8,745.4,Consumer
+ORD-1167,2023-12-10 15:00:00,Europe,Beauty,Sunscreen,7,987.23,Home Office
+ORD-1168,2023-01-20 18:00:00,Asia-Pacific,Health & Beauty,Perfume,10,288.29,Corporate
+ORD-1169,2023-11-05 04:00:00,Latin America,Health & Beauty,Lipstick,8,959.56,Corporate
+ORD-1170,2023-02-28 12:00:00,Europe,Groceries,Cereal,10,277.45,Corporate
+ORD-1171,2023-05-02 21:00:00,Latin America,Beauty,Perfume,3,1099.87,Corporate
+ORD-1172,2023-10-15 03:00:00,Europe,Food,Coffee,5,835.28,Home Office
+ORD-1173,2023-06-18 19:00:00,Latin America,Electronics,Headphones,2,906.45,Home Office
+ORD-1174,2024-01-01 20:00:00,Europe,Food,Cereal,6,497.01,Consumer
+ORD-1175,2023-04-18 21:00:00,North America,Groceries,Snacks,8,1116.51,Home Office
+ORD-1176,2023-11-07 01:00:00,Middle East,Garments,Jacket,8,758.12,Home Office
+ORD-1177,2023-08-02 05:00:00,Asia-Pacific,Groceries,Pasta,6,291.25,Corporate
+ORD-1178,2023-12-09 08:00:00,Latin America,Furniture,Bookshelf,8,992.84,Consumer
+ORD-1179,2023-09-10 20:00:00,Latin America,Health & Beauty,Lipstick,9,1055.6,Corporate
+ORD-1180,2023-03-21 00:00:00,Middle East,,Perfume,3,39.76,Consumer
+ORD-1181,2024-01-14 22:00:00,Latin America,Clothing,Sneakers,9,82.1,Home Office
+ORD-1182,2023-05-27 23:00:00,Middle East,ELECTRONICS,Smartphone,5,986.21,Corporate
+ORD-1183,2024-02-05 23:00:00,Latin America,Beauty,Sunscreen,3,804.64,Consumer
+ORD-1184,2023-07-27 10:00:00,Middle East,Clothing,Dress,6,948.14,Consumer
+ORD-1185,2023-05-22 06:00:00,Middle East,Furniture,Bookshelf,3,135.45,Consumer
+ORD-1186,2023-08-10 23:00:00,Europe,Furniture,Bookshelf,8,508.02,Home Office
+ORD-1187,2023-04-12 09:00:00,Europe,Garments,Jeans,3,906.09,Corporate
+ORD-1188,2023-09-19 20:00:00,North America,electronics,Headphones,6,232.63,Home Office
+ORD-1189,2023-03-04 15:00:00,Middle East,Apparel,Dress,3,974.11,Home Office
+ORD-1190,2023-07-08 21:00:00,Middle East,Garments,Jacket,2,1199.3,Home Office
+ORD-1191,2023-09-23 07:00:00,Europe,Health & Beauty,Sunscreen,1,987.21,Home Office
+ORD-1192,2024-01-31 17:00:00,Latin America,Electronics,Smartphone,7,662.24,Home Office
+ORD-1193,2023-08-20 08:00:00,Latin America,furniture,Sofa,5,992.35,Home Office
+ORD-1194,2023-01-28 18:00:00,Middle East,Health & Beauty,Shampoo,2,468.81,Consumer
+ORD-1195,2023-05-06 22:00:00,North America,furniture,Desk,3,226.29,Corporate
+ORD-1196,2023-01-14 08:00:00,Latin America,ELECTRONICS,Smartphone,1,127.96,Home Office
+ORD-1197,2023-11-29 23:00:00,Middle East,electronics,Tablet,4,460.65,Consumer
+ORD-1198,2023-12-03 19:00:00,Latin America,Beauty,Lipstick,5,280.82,Home Office
+ORD-1199,2023-07-24 19:00:00,Latin America,furniture,Sofa,9,923.34,Corporate
+ORD-1200,2023-02-10 20:00:00,Latin America,furniture,Lamp,6,379.18,Home Office
+ORD-1201,2023-10-18 05:00:00,Latin America,Health & Beauty,Moisturizer,4,686.22,Consumer
+ORD-1202,2023-08-07 04:00:00,Middle East,Health & Beauty,Lipstick,1,567.1,Home Office
+ORD-1203,2023-08-15 03:00:00,North America,Garments,Sneakers,8,450.64,Home Office
+ORD-1204,2023-03-24 23:00:00,,Furniture,Sofa,5,1092.19,Home Office
+ORD-1205,2023-08-14 19:00:00,Latin America,,Pasta,8,775.32,Consumer
+ORD-1206,2023-12-23 00:00:00,Latin America,Clothing,Dress,6,308.53,Consumer
+ORD-1207,2023-06-12 10:00:00,Asia-Pacific,electronics,Tablet,3,412.9,Corporate
+ORD-1208,2023-12-31 19:00:00,Europe,Furniture,Lamp,1,957.5,Home Office
+ORD-1209,2023-01-05 11:00:00,Asia-Pacific,electronics,Smartphone,7,396.33,Consumer
+ORD-1210,2023-02-03 10:00:00,Asia-Pacific,Garments,T-Shirt,3,834.54,Corporate
+ORD-1211,2023-12-08 03:00:00,Europe,Electronics,Smartphone,7,557.89,Corporate
+ORD-1212,2023-08-09 19:00:00,Europe,Furniture,Sofa,2,900.33,Consumer
+ORD-1213,2023-11-03 18:00:00,Latin America,electronics,Smartphone,8,1074.0,Consumer
+ORD-1214,2023-09-13 12:00:00,North America,Groceries,Milk,6,543.92,Consumer
+ORD-1215,2024-01-03 11:00:00,Europe,Clothing,Jacket,9,97.07,Consumer
+ORD-1216,2023-01-01 17:00:00,Middle East,furniture,Lamp,4,857.28,Corporate
+ORD-1217,2023-11-09 16:00:00,Latin America,Clothing,Sneakers,5,207.18,Home Office
+ORD-1218,2023-02-27 03:00:00,Asia-Pacific,ELECTRONICS,Laptop,9,462.01,Consumer
+ORD-1219,2023-03-09 16:00:00,Asia-Pacific,ELECTRONICS,Tablet,6,910.96,Corporate
+ORD-1220,2023-06-12 14:00:00,Europe,Health & Beauty,Perfume,2,1187.4,Consumer
+ORD-1221,2023-08-04 05:00:00,Asia-Pacific,Furniture,Sofa,10,1149.42,Home Office
+ORD-1222,2023-11-09 12:00:00,Middle East,Groceries,Pasta,1,281.16,Home Office
+ORD-1223,2023-10-09 19:00:00,Europe,Food,Snacks,2,28.48,Consumer
+ORD-1224,2023-11-01 17:00:00,Middle East,Furniture,Chair,3,,Home Office
+ORD-1225,2023-07-11 11:00:00,North America,Health & Beauty,Moisturizer,5,227.05,Consumer
+ORD-1226,2023-11-18 02:00:00,North America,Garments,T-Shirt,7,173.16,Consumer
+ORD-1227,2023-05-24 00:00:00,North America,,Headphones,4,,Home Office
+ORD-1228,2023-05-25 12:00:00,Europe,Garments,Jacket,1,151.21,Home Office
+ORD-1229,2023-06-29 23:00:00,Europe,Health & Beauty,Lipstick,3,707.38,Consumer
+ORD-1230,2024-01-29 04:00:00,Europe,Furniture,Lamp,6,247.6,Consumer
+ORD-1231,2023-07-09 17:00:00,Asia-Pacific,Electronics,Smartphone,10,1105.16,Consumer
+ORD-1232,2023-11-27 22:00:00,Latin America,Electronics,Smartwatch,5,1007.26,Corporate
+ORD-1233,2023-11-15 19:00:00,Asia-Pacific,Garments,Jacket,8,1049.34,Consumer
+ORD-1234,2024-01-22 01:00:00,Latin America,Food,Cereal,3,792.8,Consumer
+ORD-1235,2023-12-15 22:00:00,Middle East,Groceries,Cereal,4,723.93,Corporate
+ORD-1236,2023-10-22 21:00:00,Asia-Pacific,Clothing,Jeans,10,525.67,Home Office
+ORD-1237,2023-12-15 08:00:00,Asia-Pacific,Clothing,Dress,7,700.11,Consumer
+ORD-1238,2023-06-25 03:00:00,North America,Electronics,Headphones,2,241.9,Home Office
+ORD-1239,2024-01-21 00:00:00,Middle East,electronics,Headphones,2,975.73,Consumer
+ORD-1240,2024-01-29 21:00:00,Middle East,Food,Milk,8,659.86,Home Office
+ORD-1241,2023-01-18 16:00:00,Asia-Pacific,Health & Beauty,Lipstick,7,1153.13,Home Office
+ORD-1242,2023-06-16 11:00:00,Europe,ELECTRONICS,Laptop,7,233.27,Consumer
+ORD-1243,2023-11-07 02:00:00,Asia-Pacific,Health & Beauty,Sunscreen,4,904.16,Home Office
+ORD-1244,2023-03-06 00:00:00,Europe,ELECTRONICS,Laptop,6,951.66,Home Office
+ORD-1245,2024-01-23 18:00:00,Latin America,Furniture,Chair,1,396.44,Consumer
+ORD-1246,2023-03-22 18:00:00,Middle East,furniture,Desk,2,1058.02,Home Office
+ORD-1247,2023-05-07 11:00:00,Asia-Pacific,Health & Beauty,Sunscreen,6,419.15,Home Office
+ORD-1248,2023-02-28 03:00:00,Latin America,Furniture,Chair,1,387.74,Consumer
+ORD-1249,2023-11-13 15:00:00,Latin America,furniture,Sofa,3,377.22,Corporate
+ORD-1250,2023-06-12 02:00:00,Europe,Garments,T-Shirt,6,1047.31,Home Office
+ORD-1251,2023-11-19 06:00:00,Asia-Pacific,Health & Beauty,Moisturizer,1,889.4,Consumer
+ORD-1252,2023-06-05 21:00:00,North America,Furniture,Bookshelf,4,342.93,Corporate
+ORD-1253,2023-11-08 02:00:00,Middle East,Clothing,Dress,5,989.22,Home Office
+ORD-1254,2023-09-01 20:00:00,Latin America,Health & Beauty,Perfume,4,130.42,Consumer
+ORD-1255,2023-07-22 00:00:00,Asia-Pacific,Health & Beauty,Perfume,10,1016.12,Corporate
+ORD-1256,2024-01-09 00:00:00,North America,Apparel,T-Shirt,10,906.58,Consumer
+ORD-1257,2023-03-26 09:00:00,Latin America,Garments,Dress,2,,Corporate
+ORD-1258,2023-01-31 15:00:00,North America,Furniture,Desk,2,137.4,Consumer
+ORD-1259,2023-06-25 20:00:00,Middle East,Clothing,Sneakers,7,241.5,Consumer
+ORD-1260,2023-10-08 03:00:00,Latin America,Groceries,Pasta,10,700.51,Consumer
+ORD-1261,2023-12-22 04:00:00,Latin America,Electronics,Tablet,7,1199.41,Home Office
+ORD-1262,2023-03-20 04:00:00,Middle East,furniture,Lamp,2,233.3,Consumer
+ORD-1263,2023-12-19 21:00:00,Latin America,Electronics,Tablet,7,487.41,Corporate
+ORD-1264,2023-03-20 00:00:00,,electronics,Smartwatch,5,835.42,Corporate
+ORD-1265,2023-08-04 17:00:00,Asia-Pacific,Electronics,Headphones,7,1173.33,Home Office
+ORD-1266,2023-05-11 04:00:00,Asia-Pacific,Beauty,Shampoo,4,699.95,Corporate
+ORD-1267,2023-11-21 22:00:00,Europe,Groceries,Snacks,2,533.31,Home Office
+ORD-1268,2024-01-15 12:00:00,Europe,Clothing,Dress,5,381.94,Corporate
+ORD-1269,2023-07-03 23:00:00,Asia-Pacific,Clothing,Jacket,10,898.92,Corporate
+ORD-1270,2023-07-22 14:00:00,Europe,Food,Milk,8,618.04,Home Office
+ORD-1271,2023-09-19 03:00:00,Latin America,electronics,Laptop,9,1128.58,Corporate
+ORD-1272,2023-07-24 14:00:00,Asia-Pacific,Beauty,Moisturizer,10,536.24,Home Office
+ORD-1273,2023-04-25 20:00:00,Latin America,furniture,Sofa,9,1198.75,Corporate
+ORD-1274,2023-07-02 20:00:00,Asia-Pacific,Furniture,Sofa,7,657.1,Corporate
+ORD-1275,2023-04-21 03:00:00,,furniture,Bookshelf,6,478.72,Corporate
+ORD-1276,2023-05-14 23:00:00,Europe,Garments,Jeans,8,45.17,Home Office
+ORD-1277,2023-01-24 16:00:00,Europe,Apparel,Jeans,4,551.55,Consumer
+ORD-1278,2023-09-15 23:00:00,Middle East,Groceries,Cereal,8,155.89,Consumer
+ORD-1279,2023-03-20 21:00:00,Latin America,Garments,Dress,4,405.63,Consumer
+ORD-1280,2023-06-17 12:00:00,Asia-Pacific,electronics,Smartphone,3,80.36,Home Office
+ORD-1281,2023-10-29 05:00:00,North America,Furniture,Desk,9,1096.67,Corporate
+ORD-1282,2024-02-05 05:00:00,Asia-Pacific,Groceries,Snacks,8,592.07,Corporate
+ORD-1283,2023-12-01 17:00:00,Latin America,Food,Milk,2,890.58,Home Office
+ORD-1284,2023-03-30 14:00:00,Asia-Pacific,Food,Snacks,4,855.11,Corporate
+ORD-1285,2023-05-01 15:00:00,Asia-Pacific,Health & Beauty,Lipstick,10,440.2,Corporate
+ORD-1286,2023-04-24 10:00:00,Europe,Beauty,Lipstick,5,736.01,Home Office
+ORD-1287,2023-12-12 11:00:00,Middle East,furniture,Lamp,4,714.55,Consumer
+ORD-1288,2023-07-11 08:00:00,Middle East,Food,Snacks,2,745.81,Consumer
+ORD-1289,2023-04-01 10:00:00,Middle East,Garments,Sneakers,8,906.62,Corporate
+ORD-1290,2023-08-13 08:00:00,North America,Food,Cereal,2,589.49,Home Office
+ORD-1291,2023-06-07 22:00:00,Latin America,Groceries,Milk,6,503.11,Home Office
+ORD-1292,2023-12-29 18:00:00,Latin America,electronics,Laptop,9,207.6,Corporate
+ORD-1293,2023-04-08 08:00:00,Asia-Pacific,Furniture,Lamp,2,280.11,Consumer
+ORD-1294,2023-08-30 04:00:00,Asia-Pacific,ELECTRONICS,Smartwatch,8,355.64,Corporate
+ORD-1295,2023-06-12 02:00:00,Europe,ELECTRONICS,Headphones,7,190.41,Corporate
+ORD-1296,2023-05-27 18:00:00,Middle East,Health & Beauty,Moisturizer,7,659.67,Consumer
+ORD-1297,2023-08-28 02:00:00,Middle East,Groceries,Cereal,4,403.31,Home Office
+ORD-1298,2023-04-01 21:00:00,Asia-Pacific,Health & Beauty,Perfume,1,542.13,Consumer
+ORD-1299,2023-07-27 19:00:00,Europe,Groceries,Milk,8,1021.08,Corporate
+ORD-1300,2023-04-29 06:00:00,North America,,Dress,9,473.07,Home Office
+ORD-1301,2023-04-07 22:00:00,North America,Food,Coffee,8,468.13,Home Office
+ORD-1302,2023-09-06 04:00:00,Asia-Pacific,furniture,Chair,2,326.05,Consumer
+ORD-1303,2023-06-20 03:00:00,Europe,Beauty,Shampoo,9,888.58,Consumer
+ORD-1304,2023-06-08 09:00:00,Middle East,Food,Pasta,5,136.53,Corporate
+ORD-1305,2024-01-30 12:00:00,Latin America,Groceries,Pasta,9,730.6,Corporate
+ORD-1306,2023-08-17 07:00:00,Latin America,Health & Beauty,Moisturizer,5,605.99,Consumer
+ORD-1307,2023-04-18 10:00:00,Asia-Pacific,Clothing,Dress,9,1193.8,Home Office
+ORD-1308,2023-04-15 14:00:00,Europe,Health & Beauty,Perfume,6,518.94,Home Office
+ORD-1309,2023-07-07 08:00:00,North America,Furniture,Lamp,4,107.31,Home Office
+ORD-1310,2023-12-30 17:00:00,North America,ELECTRONICS,Laptop,6,440.5,Home Office
+ORD-1311,2023-03-14 21:00:00,Middle East,Beauty,Perfume,6,987.48,Home Office
+ORD-1312,2023-03-31 05:00:00,Asia-Pacific,Groceries,Cereal,5,311.23,Corporate
+ORD-1313,2023-01-22 14:00:00,Middle East,ELECTRONICS,Smartphone,1,871.82,Home Office
+ORD-1314,2023-01-29 12:00:00,Asia-Pacific,Groceries,Cereal,10,483.63,Corporate
+ORD-1315,2023-02-01 21:00:00,Asia-Pacific,Groceries,Snacks,5,420.52,Consumer
+ORD-1316,2023-07-10 01:00:00,North America,Beauty,Lipstick,2,798.75,Consumer
+ORD-1317,2024-01-19 04:00:00,Europe,Clothing,T-Shirt,9,253.47,Home Office
+ORD-1318,2023-10-05 19:00:00,North America,furniture,Chair,1,768.56,Corporate
+ORD-1319,2023-12-16 12:00:00,North America,electronics,Headphones,2,531.58,Corporate
+ORD-1320,2023-10-05 17:00:00,Asia-Pacific,Electronics,Smartwatch,3,1047.76,Consumer
+ORD-1321,2023-01-05 01:00:00,Asia-Pacific,Food,Cereal,2,961.36,Consumer
+ORD-1322,2023-09-07 23:00:00,North America,furniture,Lamp,1,493.28,Corporate
+ORD-1323,2023-04-02 22:00:00,Asia-Pacific,ELECTRONICS,Headphones,8,124.22,Corporate
+ORD-1324,2023-05-21 23:00:00,North America,Beauty,Lipstick,4,85.14,Corporate
+ORD-1325,2023-12-13 14:00:00,Middle East,Health & Beauty,Lipstick,6,74.98,Consumer
+ORD-1326,2024-01-04 23:00:00,Europe,Furniture,Bookshelf,10,,Corporate
+ORD-1327,2023-12-04 22:00:00,North America,Groceries,Milk,3,499.17,Consumer
+ORD-1328,2023-06-27 15:00:00,Latin America,furniture,Sofa,8,325.14,Consumer
+ORD-1329,2023-11-05 10:00:00,Europe,Health & Beauty,Lipstick,10,496.55,Consumer
+ORD-1330,2023-09-13 14:00:00,Latin America,Groceries,Pasta,6,787.03,Home Office
+ORD-1331,2023-08-02 16:00:00,Asia-Pacific,Garments,Sneakers,9,433.35,Consumer
+ORD-1332,2023-08-29 03:00:00,North America,Furniture,Bookshelf,10,427.74,Corporate
+ORD-1333,2023-06-13 15:00:00,Asia-Pacific,electronics,Headphones,5,329.27,Corporate
+ORD-1334,2024-02-03 11:00:00,Middle East,Electronics,Laptop,3,433.24,Home Office
+ORD-1335,2023-07-02 20:00:00,Asia-Pacific,Electronics,Tablet,7,743.96,Consumer
+ORD-1336,2023-07-24 19:00:00,Europe,Groceries,Snacks,4,859.6,Home Office
+ORD-1337,2023-01-16 10:00:00,Asia-Pacific,Furniture,Lamp,8,562.16,Home Office
+ORD-1338,2024-01-06 18:00:00,Middle East,Electronics,Tablet,10,532.06,Consumer
+ORD-1339,2024-01-29 14:00:00,Middle East,electronics,Laptop,10,626.17,Corporate
+ORD-1340,2023-02-23 13:00:00,Latin America,Groceries,Milk,7,1199.94,Corporate
+ORD-1341,2023-09-23 20:00:00,Latin America,Groceries,Milk,4,536.19,Consumer
+ORD-1342,2023-06-24 20:00:00,Asia-Pacific,Health & Beauty,Perfume,7,240.15,Home Office
+ORD-1343,2023-03-08 09:00:00,Middle East,Health & Beauty,Lipstick,4,546.41,Consumer
+ORD-1344,2023-05-07 01:00:00,Europe,electronics,Laptop,5,923.54,Consumer
+ORD-1345,2023-01-28 02:00:00,Asia-Pacific,Furniture,Chair,10,931.58,Consumer
+ORD-1346,2023-06-10 00:00:00,Middle East,Beauty,Sunscreen,1,926.4,Corporate
+ORD-1347,2023-03-30 15:00:00,Latin America,Food,Snacks,1,364.34,Home Office
+ORD-1348,2023-09-13 19:00:00,,electronics,Tablet,1,552.87,Corporate
+ORD-1349,2023-06-20 15:00:00,North America,Electronics,Smartphone,5,311.73,Consumer
+ORD-1350,2023-10-27 11:00:00,Asia-Pacific,Apparel,Jacket,9,28.02,Consumer
+ORD-1351,2023-12-09 22:00:00,Middle East,ELECTRONICS,Tablet,3,1110.27,Home Office
+ORD-1352,2023-12-03 13:00:00,North America,Beauty,Perfume,6,924.2,Corporate
+ORD-1353,2023-01-16 11:00:00,Asia-Pacific,ELECTRONICS,Tablet,2,651.04,Corporate
+ORD-1354,2023-09-01 01:00:00,North America,Clothing,Jacket,3,265.17,Consumer
+ORD-1355,2023-10-17 00:00:00,Europe,electronics,Smartphone,2,892.94,Corporate
+ORD-1356,2023-12-16 17:00:00,North America,furniture,Sofa,2,128.32,Home Office
+ORD-1357,2023-01-20 14:00:00,Latin America,Garments,Jeans,5,826.11,Home Office
+ORD-1358,2023-08-14 07:00:00,North America,Food,Pasta,10,626.1,Home Office
+ORD-1359,2023-07-26 05:00:00,Asia-Pacific,Food,Snacks,3,592.98,Corporate
+ORD-1360,2023-01-20 06:00:00,Europe,Health & Beauty,Moisturizer,8,47.62,Corporate
+ORD-1361,2023-11-29 05:00:00,Middle East,Electronics,Laptop,1,623.93,Home Office
+ORD-1362,2024-01-03 07:00:00,Asia-Pacific,Beauty,Shampoo,4,46.64,Home Office
+ORD-1363,2023-01-28 08:00:00,Middle East,Beauty,Moisturizer,1,544.31,Consumer
+ORD-1364,2023-01-05 06:00:00,Asia-Pacific,Electronics,Smartphone,8,746.32,Home Office
+ORD-1365,2024-01-14 11:00:00,Asia-Pacific,Groceries,Pasta,6,698.94,Consumer
+ORD-1366,2024-01-05 04:00:00,Europe,Apparel,T-Shirt,4,618.63,Home Office
+ORD-1367,2023-12-25 11:00:00,Middle East,Electronics,Smartphone,1,942.12,Consumer
+ORD-1368,2023-08-24 23:00:00,Latin America,Groceries,Pasta,10,720.97,Corporate
+ORD-1369,2023-01-12 17:00:00,Latin America,Groceries,Pasta,4,64.27,Consumer
+ORD-1370,2023-12-30 01:00:00,Asia-Pacific,Electronics,Laptop,8,585.3,Home Office
+ORD-1371,2023-09-19 17:00:00,Middle East,Clothing,T-Shirt,5,159.52,Consumer
+ORD-1372,2023-01-05 02:00:00,Middle East,Apparel,Jeans,3,134.18,Corporate
+ORD-1373,2023-08-14 12:00:00,Asia-Pacific,Garments,Jacket,6,65.79,Home Office
+ORD-1374,2023-04-15 08:00:00,North America,Clothing,Sneakers,3,986.9,Corporate
+ORD-1375,2023-07-27 17:00:00,Europe,furniture,Chair,1,157.78,Consumer
+ORD-1376,2024-01-13 11:00:00,Latin America,Electronics,Tablet,5,256.49,Corporate
+ORD-1377,2023-09-19 17:00:00,Middle East,Garments,Dress,3,444.76,Consumer
+ORD-1378,2023-02-28 23:00:00,Middle East,Food,Pasta,9,76.72,Home Office
+ORD-1379,2023-01-02 16:00:00,Asia-Pacific,,Snacks,1,135.97,Home Office
+ORD-1380,2023-03-13 17:00:00,North America,Beauty,Shampoo,2,665.35,Consumer
+ORD-1381,2023-12-18 05:00:00,Europe,furniture,Sofa,2,1009.4,Corporate
+ORD-1382,2023-04-15 15:00:00,Europe,Beauty,Lipstick,1,1066.39,Home Office
+ORD-1383,2023-04-12 06:00:00,Latin America,Garments,Sneakers,9,619.47,Corporate
+ORD-1384,2023-06-03 09:00:00,Europe,Apparel,Dress,9,1188.81,Consumer
+ORD-1385,2023-08-02 12:00:00,Middle East,Health & Beauty,Perfume,10,825.76,Home Office
+ORD-1386,2023-06-18 19:00:00,North America,Furniture,Desk,4,137.93,Home Office
+ORD-1387,2023-06-10 12:00:00,Latin America,Clothing,Jeans,1,1026.23,Corporate
+ORD-1388,2023-05-14 02:00:00,North America,electronics,Smartphone,1,27.02,Consumer
+ORD-1389,2023-03-30 05:00:00,North America,Apparel,Dress,8,807.38,Consumer
+ORD-1390,2023-03-18 20:00:00,Middle East,Furniture,Desk,2,1054.89,Home Office
+ORD-1391,2023-08-14 01:00:00,Middle East,Furniture,Bookshelf,9,459.67,Home Office
+ORD-1392,2023-10-29 02:00:00,North America,Groceries,Snacks,8,772.02,Home Office
+ORD-1393,2023-04-22 01:00:00,Europe,furniture,Bookshelf,10,11.47,Home Office
+ORD-1394,2023-07-27 01:00:00,Middle East,furniture,Desk,3,600.21,Consumer
+ORD-1395,2023-09-22 16:00:00,Latin America,Beauty,Sunscreen,8,488.21,Home Office
+ORD-1396,2023-04-06 06:00:00,North America,Furniture,Sofa,7,372.7,Home Office
+ORD-1397,2024-01-08 14:00:00,Latin America,furniture,Desk,3,669.2,Home Office
+ORD-1398,2023-07-12 21:00:00,Europe,Clothing,Sneakers,2,798.49,Home Office
+ORD-1399,2023-03-13 12:00:00,Asia-Pacific,Garments,Dress,2,285.36,Corporate
+ORD-1400,2023-09-27 04:00:00,Middle East,ELECTRONICS,Headphones,5,1068.31,Corporate
+ORD-1401,2023-11-12 16:00:00,Middle East,electronics,Laptop,8,567.85,Home Office
+ORD-1402,2024-01-03 03:00:00,Latin America,Groceries,Pasta,2,295.03,Consumer
+ORD-1403,2023-08-06 23:00:00,Europe,Health & Beauty,Shampoo,8,465.27,Consumer
+ORD-1404,2023-08-28 01:00:00,Latin America,,Dress,2,135.75,Consumer
+ORD-1405,2023-02-03 08:00:00,Middle East,furniture,Chair,1,218.55,Corporate
+ORD-1406,2023-09-30 13:00:00,Asia-Pacific,Clothing,Jeans,4,1058.4,Home Office
+ORD-1407,2024-02-04 22:00:00,Middle East,Beauty,Shampoo,3,531.18,Consumer
+ORD-1408,2023-03-14 22:00:00,Europe,Health & Beauty,Lipstick,5,464.25,Consumer
+ORD-1409,2023-01-13 22:00:00,Europe,Beauty,Lipstick,3,203.86,Consumer
+ORD-1410,2023-03-01 17:00:00,Middle East,Beauty,Sunscreen,1,778.97,Home Office
+ORD-1411,2023-12-10 06:00:00,Asia-Pacific,Electronics,Laptop,10,814.09,Corporate
+ORD-1412,2023-10-03 02:00:00,,Clothing,Jeans,7,45.88,Home Office
+ORD-1413,2023-09-15 07:00:00,Asia-Pacific,Beauty,Moisturizer,2,1100.32,Consumer
+ORD-1414,2023-05-22 07:00:00,Asia-Pacific,Beauty,Sunscreen,4,157.39,Corporate
+ORD-1415,2024-01-04 11:00:00,Asia-Pacific,Furniture,Chair,2,76.1,Consumer
+ORD-1416,2023-02-21 07:00:00,Middle East,furniture,Bookshelf,1,1109.68,Consumer
+ORD-1417,2023-05-14 11:00:00,Europe,furniture,Lamp,5,382.58,Home Office
+ORD-1418,2023-06-17 07:00:00,Europe,ELECTRONICS,Smartwatch,9,207.46,Corporate
+ORD-1419,2023-08-25 09:00:00,Middle East,Apparel,Sneakers,7,753.69,Corporate
+ORD-1420,2023-11-10 09:00:00,Asia-Pacific,Health & Beauty,Sunscreen,10,765.67,Corporate
+ORD-1421,2023-12-30 23:00:00,North America,Beauty,Lipstick,10,442.14,Home Office
+ORD-1422,2023-09-15 22:00:00,North America,electronics,Laptop,9,12.83,Consumer
+ORD-1423,2023-11-24 21:00:00,North America,Furniture,Lamp,6,667.11,Consumer
+ORD-1424,2023-05-29 12:00:00,Europe,Electronics,Headphones,7,630.14,Consumer
+ORD-1425,2023-01-13 03:00:00,Europe,Apparel,T-Shirt,1,1191.13,Home Office
+ORD-1426,2023-07-16 23:00:00,Middle East,ELECTRONICS,Smartphone,10,1189.63,Corporate
+ORD-1427,2023-05-23 03:00:00,Latin America,Clothing,Sneakers,7,700.4,Home Office
+ORD-1428,2023-02-15 16:00:00,North America,Garments,Dress,4,437.82,Consumer
+ORD-1429,2023-08-21 15:00:00,Latin America,,T-Shirt,4,178.98,Consumer
+ORD-1430,2023-10-01 10:00:00,Europe,Food,Pasta,9,398.03,Corporate
+ORD-1431,2023-01-21 00:00:00,Europe,Food,Cereal,2,67.27,Corporate
+ORD-1432,2023-09-23 14:00:00,North America,Health & Beauty,Shampoo,6,101.8,Consumer
+ORD-1433,2023-10-24 17:00:00,North America,Groceries,Pasta,2,1047.34,Home Office
+ORD-1434,2023-04-23 02:00:00,Middle East,Furniture,Chair,3,681.04,Home Office
+ORD-1435,2023-11-03 15:00:00,North America,Garments,Dress,7,954.92,Corporate
+ORD-1436,2023-09-13 05:00:00,Europe,Garments,Dress,8,643.07,Consumer
+ORD-1437,2023-12-12 01:00:00,Asia-Pacific,Garments,Jeans,8,993.9,Consumer
+ORD-1438,2024-01-19 18:00:00,Europe,Electronics,Tablet,7,,Consumer
+ORD-1439,2023-06-25 06:00:00,Latin America,Furniture,Sofa,3,902.69,Corporate
+ORD-1440,2023-11-11 18:00:00,Middle East,Food,Snacks,10,651.74,Home Office
+ORD-1441,2023-11-22 19:00:00,Asia-Pacific,Food,Cereal,8,688.54,Consumer
+ORD-1442,2023-12-11 07:00:00,Middle East,Garments,Jacket,2,241.53,Home Office
+ORD-1443,2023-08-10 16:00:00,Latin America,furniture,Sofa,8,655.83,Consumer
+ORD-1444,2023-10-01 12:00:00,Middle East,Apparel,T-Shirt,7,980.03,Consumer
+ORD-1445,2023-08-20 22:00:00,North America,Food,Milk,1,349.68,Consumer
+ORD-1446,2023-11-02 16:00:00,Latin America,ELECTRONICS,Tablet,5,611.25,Home Office
+ORD-1447,2023-10-27 18:00:00,Europe,Furniture,Sofa,4,671.84,Consumer
+ORD-1448,2023-11-22 14:00:00,Asia-Pacific,Garments,Jeans,5,892.92,Corporate
+ORD-1449,2023-12-22 04:00:00,Asia-Pacific,Groceries,Snacks,10,908.04,Consumer
+ORD-1450,2023-02-07 21:00:00,North America,furniture,Desk,8,546.06,Consumer
+ORD-1451,2023-01-25 11:00:00,Middle East,Electronics,Headphones,5,57.57,Corporate
+ORD-1452,2024-01-21 00:00:00,Middle East,Groceries,Milk,8,959.88,Consumer
+ORD-1453,2023-09-01 17:00:00,Europe,ELECTRONICS,Smartwatch,2,272.25,Consumer
+ORD-1454,2023-06-30 18:00:00,North America,Beauty,Shampoo,1,866.71,Home Office
+ORD-1455,2023-05-31 05:00:00,Asia-Pacific,ELECTRONICS,Laptop,2,983.29,Consumer
+ORD-1456,2023-10-08 12:00:00,North America,Groceries,Snacks,7,165.29,Consumer
+ORD-1457,2023-07-19 08:00:00,Latin America,Health & Beauty,Shampoo,5,899.43,Corporate
+ORD-1458,2023-07-06 03:00:00,Europe,Garments,Jacket,2,239.75,Home Office
+ORD-1459,2023-12-15 17:00:00,North America,electronics,Headphones,6,503.06,Consumer
+ORD-1460,2023-01-08 03:00:00,Latin America,electronics,Laptop,9,299.96,Home Office
+ORD-1461,2023-07-29 18:00:00,North America,Groceries,Coffee,7,344.86,Corporate
+ORD-1462,2023-12-16 11:00:00,Latin America,electronics,Laptop,1,276.76,Consumer
+ORD-1463,2023-05-02 17:00:00,Latin America,Electronics,Laptop,10,483.62,Consumer
+ORD-1464,2023-11-11 02:00:00,Asia-Pacific,Health & Beauty,Moisturizer,7,106.82,Corporate
+ORD-1465,2023-07-31 06:00:00,,Clothing,Sneakers,3,550.56,Home Office
+ORD-1466,2023-04-15 13:00:00,Latin America,Beauty,Perfume,3,968.46,Consumer
+ORD-1467,2023-07-23 06:00:00,Latin America,Garments,T-Shirt,3,208.02,Consumer
+ORD-1468,2023-12-31 16:00:00,Middle East,Groceries,Snacks,3,214.56,Consumer
+ORD-1469,2023-04-10 08:00:00,Asia-Pacific,Furniture,Bookshelf,5,1105.71,Consumer
+ORD-1470,2023-03-27 07:00:00,Asia-Pacific,Electronics,Smartwatch,7,72.85,Home Office
+ORD-1471,2023-12-23 15:00:00,Asia-Pacific,Health & Beauty,Shampoo,2,679.32,Home Office
+ORD-1472,2023-01-23 16:00:00,North America,Groceries,Pasta,4,218.75,Corporate
+ORD-1473,2023-05-02 06:00:00,North America,ELECTRONICS,Headphones,2,929.88,Corporate
+ORD-1474,2023-06-23 15:00:00,Latin America,Food,Cereal,8,,Corporate
+ORD-1475,2023-06-25 16:00:00,Middle East,furniture,Bookshelf,5,763.22,Consumer
+ORD-1476,2023-06-21 01:00:00,,electronics,Headphones,5,433.01,Corporate
+ORD-1477,2023-12-06 21:00:00,Latin America,Food,Snacks,10,826.03,Corporate
+ORD-1478,2023-05-17 01:00:00,North America,Beauty,Perfume,10,917.41,Home Office
+ORD-1479,2023-02-25 10:00:00,North America,Food,Pasta,1,210.3,Consumer
+ORD-1480,2023-05-11 14:00:00,Europe,Clothing,Jacket,4,333.09,Corporate
+ORD-1481,2023-04-08 17:00:00,North America,Health & Beauty,Sunscreen,2,432.44,Corporate
+ORD-1482,2023-08-03 13:00:00,North America,Beauty,Lipstick,2,498.97,Home Office
+ORD-1483,2023-12-26 06:00:00,Middle East,ELECTRONICS,Smartphone,3,585.15,Corporate
+ORD-1484,2023-10-15 09:00:00,Europe,Beauty,Shampoo,3,337.41,Corporate
+ORD-1485,2023-04-02 14:00:00,Latin America,Food,Snacks,6,1046.99,Consumer
+ORD-1486,2023-10-04 22:00:00,Europe,Clothing,Jeans,9,952.01,Corporate
+ORD-1487,2023-03-19 01:00:00,Europe,,Cereal,4,1034.35,Home Office
+ORD-1488,2023-01-22 15:00:00,Latin America,Apparel,Sneakers,9,619.9,Corporate
+ORD-1489,2023-06-10 15:00:00,Latin America,Food,Pasta,6,1099.61,Home Office
+ORD-1490,2023-08-28 21:00:00,Middle East,Electronics,Laptop,3,731.69,Home Office
+ORD-1491,2023-09-20 19:00:00,Asia-Pacific,Garments,Jacket,6,738.84,Consumer
+ORD-1492,2023-04-30 00:00:00,Middle East,Garments,T-Shirt,4,355.25,Home Office
+ORD-1493,2023-03-23 16:00:00,Middle East,Clothing,Jeans,4,680.02,Corporate
+ORD-1494,2023-05-25 01:00:00,Europe,Food,Cereal,10,840.88,Home Office
+ORD-1495,2023-09-28 10:00:00,Asia-Pacific,Groceries,Pasta,4,808.52,Home Office
+ORD-1496,2023-08-21 16:00:00,Asia-Pacific,Garments,Dress,3,607.5,Corporate
+ORD-1497,2023-07-15 02:00:00,,Health & Beauty,Lipstick,8,320.83,Consumer
+ORD-1498,2023-08-25 19:00:00,North America,Groceries,Snacks,5,549.22,Consumer
+ORD-1499,2023-03-20 21:00:00,Europe,Food,Coffee,7,8.88,Home Office
+ORD-1500,2023-12-23 00:00:00,Asia-Pacific,furniture,Chair,2,1178.77,Corporate
+ORD-1501,2023-12-07 22:00:00,Middle East,Clothing,Jacket,3,1130.91,Home Office
+ORD-1502,2023-03-01 23:00:00,Middle East,Furniture,Sofa,8,160.01,Home Office
+ORD-1503,2024-01-08 22:00:00,Europe,furniture,Desk,7,45.68,Home Office
+ORD-1504,2023-08-03 06:00:00,Latin America,Garments,T-Shirt,1,387.16,Corporate
+ORD-1505,2023-04-03 21:00:00,Middle East,furniture,Sofa,4,526.92,Corporate
+ORD-1506,2024-01-04 03:00:00,North America,furniture,Chair,10,17.54,Home Office
+ORD-1507,2023-08-07 15:00:00,North America,electronics,Smartwatch,8,453.41,Corporate
+ORD-1508,2023-10-15 18:00:00,Latin America,Furniture,Bookshelf,10,562.13,Consumer
+ORD-1509,2023-04-14 01:00:00,Latin America,ELECTRONICS,Smartphone,2,1020.65,Corporate
+ORD-1510,2023-09-02 09:00:00,Asia-Pacific,furniture,Desk,10,323.9,Consumer
+ORD-1511,2023-08-22 12:00:00,Middle East,furniture,Sofa,9,1160.71,Corporate
+ORD-1512,2023-06-06 05:00:00,Latin America,Groceries,Pasta,9,848.19,Corporate
+ORD-1513,2023-07-07 10:00:00,Asia-Pacific,Furniture,Desk,2,766.06,Corporate
+ORD-1514,2023-06-25 21:00:00,North America,furniture,Bookshelf,3,1152.16,Home Office
+ORD-1515,2023-05-17 08:00:00,Latin America,ELECTRONICS,Smartwatch,4,559.84,Consumer
+ORD-1516,2023-11-13 18:00:00,North America,Furniture,Chair,7,11.52,Home Office
+ORD-1517,2023-06-28 13:00:00,Europe,furniture,Desk,5,1042.26,Home Office
+ORD-1518,2023-12-24 04:00:00,Asia-Pacific,Health & Beauty,Moisturizer,1,979.27,Home Office
+ORD-1519,2023-04-16 21:00:00,Europe,Clothing,Sneakers,10,544.4,Corporate
+ORD-1520,2023-11-09 21:00:00,North America,Furniture,Chair,4,829.97,Consumer
+ORD-1521,2023-12-16 01:00:00,Asia-Pacific,Electronics,Headphones,7,953.65,Corporate
+ORD-1522,2023-01-09 00:00:00,Middle East,Beauty,Shampoo,4,883.48,Home Office
+ORD-1523,2023-07-08 20:00:00,Middle East,Furniture,Lamp,8,31.18,Home Office
+ORD-1524,2023-10-24 23:00:00,Middle East,Apparel,T-Shirt,8,969.52,Corporate
+ORD-1525,2023-11-22 12:00:00,North America,Food,Coffee,10,824.61,Home Office
+ORD-1526,2023-07-23 11:00:00,Middle East,furniture,Chair,4,926.27,Corporate
+ORD-1527,2023-08-05 04:00:00,Europe,electronics,Smartwatch,8,163.55,Home Office
+ORD-1528,2023-07-11 09:00:00,North America,Health & Beauty,Shampoo,3,,Consumer
+ORD-1529,2023-08-30 23:00:00,Middle East,furniture,Desk,2,646.43,Home Office
+ORD-1530,2023-10-17 12:00:00,Asia-Pacific,Food,Cereal,7,960.11,Corporate
+ORD-1531,2023-12-14 06:00:00,Middle East,Groceries,Snacks,3,700.99,Corporate
+ORD-1532,2023-04-18 00:00:00,Middle East,Food,Cereal,6,741.0,Consumer
+ORD-1533,2024-01-15 22:00:00,Asia-Pacific,ELECTRONICS,Headphones,3,174.69,Consumer
+ORD-1534,2023-10-05 22:00:00,Middle East,Beauty,Perfume,10,581.24,Home Office
+ORD-1535,2023-12-07 10:00:00,North America,Food,Cereal,4,543.22,Corporate
+ORD-1536,2023-05-29 17:00:00,Europe,electronics,Headphones,6,510.32,Consumer
+ORD-1537,2023-07-31 02:00:00,Middle East,Apparel,Dress,7,967.85,Home Office
+ORD-1538,2023-01-12 15:00:00,Europe,Clothing,T-Shirt,6,770.87,Corporate
+ORD-1539,2023-07-29 20:00:00,Asia-Pacific,Beauty,Moisturizer,3,1043.14,Consumer
+ORD-1540,2023-04-18 23:00:00,Latin America,Clothing,T-Shirt,7,431.49,Corporate
+ORD-1541,2023-06-30 02:00:00,Latin America,Apparel,Jacket,3,853.06,Consumer
+ORD-1542,2023-01-05 01:00:00,Asia-Pacific,Furniture,Lamp,9,954.87,Home Office
+ORD-1543,2024-01-12 17:00:00,Asia-Pacific,electronics,Smartphone,1,809.98,Consumer
+ORD-1544,2023-03-06 22:00:00,Latin America,ELECTRONICS,Smartphone,4,873.97,Home Office
+ORD-1545,2023-06-17 13:00:00,North America,furniture,Desk,8,651.25,Consumer
+ORD-1546,2023-06-29 01:00:00,Europe,Beauty,Moisturizer,2,491.73,Corporate
+ORD-1547,2023-06-10 02:00:00,Asia-Pacific,Clothing,Jeans,3,31.15,Corporate
+ORD-1548,2023-10-31 14:00:00,North America,Furniture,Desk,10,890.66,Consumer
+ORD-1549,2023-10-20 00:00:00,Europe,electronics,Tablet,6,516.0,Consumer
+ORD-1550,2023-01-24 18:00:00,North America,Health & Beauty,Perfume,5,221.65,Corporate
+ORD-1551,2024-01-02 01:00:00,Middle East,Health & Beauty,Moisturizer,5,559.8,Corporate
+ORD-1552,2023-09-13 00:00:00,Asia-Pacific,Beauty,Shampoo,6,1104.25,Home Office
+ORD-1553,2024-01-07 00:00:00,North America,Apparel,Jacket,7,1082.43,Corporate
+ORD-1554,2023-12-11 23:00:00,Europe,Beauty,Moisturizer,2,121.7,Corporate
+ORD-1555,2024-02-01 04:00:00,Latin America,furniture,Chair,1,28.85,Consumer
+ORD-1556,2023-02-23 05:00:00,Latin America,Electronics,Tablet,2,1012.61,Corporate
+ORD-1557,2023-10-26 10:00:00,North America,Beauty,Perfume,7,,Home Office
+ORD-1558,2023-09-01 05:00:00,Asia-Pacific,Garments,T-Shirt,8,287.03,Consumer
+ORD-1559,2023-01-17 20:00:00,Asia-Pacific,,Lipstick,7,436.34,Home Office
+ORD-1560,2023-01-21 10:00:00,Asia-Pacific,Beauty,Lipstick,9,18.5,Consumer
+ORD-1561,2023-04-08 15:00:00,Middle East,Beauty,Sunscreen,4,135.34,Home Office
+ORD-1562,2024-01-10 18:00:00,Middle East,Clothing,Dress,7,373.31,Corporate
+ORD-1563,2024-01-12 22:00:00,Latin America,Garments,Sneakers,10,425.62,Consumer
+ORD-1564,2023-11-24 16:00:00,North America,Furniture,Chair,8,65.01,Consumer
+ORD-1565,2023-04-25 01:00:00,Middle East,Health & Beauty,Shampoo,5,416.7,Corporate
+ORD-1566,2023-11-28 05:00:00,Latin America,Beauty,Perfume,4,63.74,Consumer
+ORD-1567,2023-01-24 11:00:00,North America,Furniture,Desk,3,153.32,Home Office
+ORD-1568,2023-10-23 12:00:00,Middle East,electronics,Tablet,8,1186.43,Home Office
+ORD-1569,2023-10-03 06:00:00,North America,Garments,Jeans,6,539.15,Corporate
+ORD-1570,2023-08-27 14:00:00,Latin America,Garments,Jacket,7,302.07,Home Office
+ORD-1571,2023-04-22 19:00:00,Middle East,Beauty,Shampoo,7,849.32,Home Office
+ORD-1572,2023-02-12 17:00:00,Asia-Pacific,Clothing,T-Shirt,10,120.58,Consumer
+ORD-1573,2023-06-21 13:00:00,Asia-Pacific,ELECTRONICS,Headphones,5,247.84,Consumer
+ORD-1574,2023-09-21 15:00:00,Middle East,Electronics,Laptop,3,923.18,Consumer
+ORD-1575,2024-01-19 23:00:00,Middle East,Garments,Jacket,7,344.27,Home Office
+ORD-1576,2023-05-19 16:00:00,Latin America,Electronics,Tablet,1,958.75,Home Office
+ORD-1577,2023-07-19 14:00:00,Middle East,Health & Beauty,Sunscreen,10,359.85,Consumer
+ORD-1578,2023-09-15 18:00:00,North America,ELECTRONICS,Smartwatch,5,979.1,Home Office
+ORD-1579,2023-10-18 19:00:00,North America,Health & Beauty,Shampoo,6,226.47,Home Office
+ORD-1580,2023-08-28 04:00:00,Middle East,,Jeans,10,316.81,Consumer
+ORD-1581,2023-01-17 12:00:00,Middle East,furniture,Desk,1,969.21,Corporate
+ORD-1582,2023-06-12 03:00:00,Latin America,Apparel,Jacket,2,71.6,Corporate
+ORD-1583,2023-07-10 15:00:00,Middle East,Furniture,Chair,6,139.03,Home Office
+ORD-1584,2023-08-16 03:00:00,Asia-Pacific,Beauty,Sunscreen,1,123.24,Corporate
+ORD-1585,2023-05-19 10:00:00,Asia-Pacific,Health & Beauty,Moisturizer,2,157.93,Home Office
+ORD-1586,2023-07-11 05:00:00,,ELECTRONICS,Headphones,7,663.04,Consumer
+ORD-1587,2023-09-25 09:00:00,Latin America,ELECTRONICS,Headphones,10,310.22,Home Office
+ORD-1588,2023-01-05 15:00:00,Latin America,Health & Beauty,Lipstick,5,823.71,Home Office
+ORD-1589,2023-02-01 09:00:00,Middle East,Furniture,Desk,9,958.25,Home Office
+ORD-1590,2023-03-20 04:00:00,Middle East,Food,Coffee,6,715.71,Consumer
+ORD-1591,2024-01-20 11:00:00,Asia-Pacific,Electronics,Headphones,2,940.38,Home Office
+ORD-1592,2023-07-15 22:00:00,Asia-Pacific,Apparel,T-Shirt,5,65.27,Corporate
+ORD-1593,2023-03-21 22:00:00,Europe,Food,Cereal,1,1077.53,Corporate
+ORD-1594,2023-09-12 23:00:00,North America,,Smartwatch,5,1056.83,Consumer
+ORD-1595,2023-05-15 17:00:00,Asia-Pacific,Groceries,Coffee,8,40.59,Corporate
+ORD-1596,2023-06-23 16:00:00,Europe,Food,Coffee,8,951.59,Corporate
+ORD-1597,2023-10-26 17:00:00,Asia-Pacific,Furniture,Desk,8,774.55,Consumer
+ORD-1598,2023-07-23 13:00:00,North America,furniture,Desk,2,625.13,Corporate
+ORD-1599,2023-11-05 05:00:00,Europe,Health & Beauty,Moisturizer,4,674.28,Consumer
+ORD-1600,2023-09-16 10:00:00,Middle East,Garments,Jacket,5,965.67,Consumer
+ORD-1601,2024-01-23 19:00:00,Europe,Furniture,Lamp,10,973.3,Home Office
+ORD-1602,2023-06-08 04:00:00,Latin America,Electronics,Headphones,1,566.83,Home Office
+ORD-1603,2023-07-22 08:00:00,Latin America,Groceries,Cereal,9,809.88,Consumer
+ORD-1604,2023-02-26 17:00:00,Middle East,furniture,Desk,4,515.24,Home Office
+ORD-1605,2024-01-20 13:00:00,Asia-Pacific,Food,Cereal,2,823.5,Consumer
+ORD-1606,2023-08-25 20:00:00,Asia-Pacific,electronics,Smartphone,7,638.51,Corporate
+ORD-1607,2024-01-25 17:00:00,Asia-Pacific,Apparel,Dress,9,465.18,Corporate
+ORD-1608,2023-07-29 13:00:00,Middle East,Health & Beauty,Sunscreen,4,344.71,Home Office
+ORD-1609,2023-10-22 17:00:00,Europe,Health & Beauty,Sunscreen,6,996.22,Consumer
+ORD-1610,2023-03-16 00:00:00,Asia-Pacific,Furniture,Chair,10,834.69,Consumer
+ORD-1611,2023-12-25 19:00:00,Europe,Furniture,Bookshelf,4,271.47,Home Office
+ORD-1612,2023-02-10 03:00:00,Latin America,Electronics,Smartwatch,6,1050.46,Corporate
+ORD-1613,2023-06-19 12:00:00,North America,Beauty,Lipstick,7,1154.36,Consumer
+ORD-1614,2023-06-13 20:00:00,North America,electronics,Tablet,3,698.18,Home Office
+ORD-1615,2023-09-12 00:00:00,Latin America,Apparel,Dress,2,959.6,Consumer
+ORD-1616,2024-01-28 17:00:00,Asia-Pacific,furniture,Lamp,8,910.35,Corporate
+ORD-1617,2023-03-15 17:00:00,Asia-Pacific,Health & Beauty,Sunscreen,3,94.63,Home Office
+ORD-1618,2023-06-12 01:00:00,Latin America,,Milk,7,30.45,Home Office
+ORD-1619,2023-12-11 17:00:00,North America,electronics,Laptop,10,870.64,Home Office
+ORD-1620,2023-07-14 22:00:00,Asia-Pacific,Beauty,Lipstick,1,94.98,Corporate
+ORD-1621,2023-12-02 01:00:00,Asia-Pacific,Health & Beauty,Perfume,8,1168.76,Consumer
+ORD-1622,2023-10-25 10:00:00,Middle East,Food,Snacks,8,,Consumer
+ORD-1623,2023-06-27 14:00:00,Latin America,Groceries,Milk,9,841.22,Corporate
+ORD-1624,2023-05-02 14:00:00,Europe,Health & Beauty,Lipstick,1,1155.59,Corporate
+ORD-1625,2023-06-16 21:00:00,Asia-Pacific,Groceries,Coffee,4,273.89,Corporate
+ORD-1626,2023-09-19 10:00:00,Middle East,Electronics,Smartwatch,3,409.93,Consumer
+ORD-1627,2023-12-31 04:00:00,Europe,Food,Pasta,2,721.36,Home Office
+ORD-1628,2023-06-10 23:00:00,Europe,Beauty,Lipstick,4,984.82,Corporate
+ORD-1629,2023-07-01 03:00:00,Middle East,Garments,Dress,3,530.77,Corporate
+ORD-1630,2023-09-15 02:00:00,Europe,Health & Beauty,Shampoo,2,1183.86,Home Office
+ORD-1631,2023-07-08 17:00:00,Latin America,Groceries,Milk,8,220.93,Consumer
+ORD-1632,2023-08-08 04:00:00,Middle East,Furniture,Bookshelf,2,650.68,Consumer
+ORD-1633,2023-07-17 23:00:00,Europe,furniture,Chair,8,661.83,Consumer
+ORD-1634,2023-09-21 10:00:00,Europe,Food,Cereal,8,452.7,Corporate
+ORD-1635,2023-03-07 21:00:00,Latin America,Electronics,Headphones,10,1035.44,Home Office
+ORD-1636,2023-01-08 02:00:00,North America,ELECTRONICS,Smartphone,10,1033.69,Corporate
+ORD-1637,2023-08-23 20:00:00,Asia-Pacific,Electronics,Headphones,10,834.33,Consumer
+ORD-1638,2023-01-13 16:00:00,Asia-Pacific,Electronics,Laptop,1,684.1,Consumer
+ORD-1639,2023-02-05 09:00:00,Latin America,Food,Milk,3,464.69,Consumer
+ORD-1640,2023-01-24 14:00:00,North America,ELECTRONICS,Smartwatch,4,67.32,Consumer
+ORD-1641,2023-07-31 00:00:00,Europe,Furniture,Chair,4,821.29,Consumer
+ORD-1642,2023-01-08 18:00:00,Europe,Furniture,Bookshelf,2,32.2,Consumer
+ORD-1643,2023-10-12 06:00:00,Europe,Apparel,T-Shirt,10,562.45,Consumer
+ORD-1644,2023-10-14 06:00:00,Latin America,Electronics,Tablet,2,952.11,Home Office
+ORD-1645,2023-06-12 15:00:00,Asia-Pacific,Clothing,Jacket,3,196.62,Home Office
+ORD-1646,2023-08-26 05:00:00,North America,Apparel,T-Shirt,6,95.77,Home Office
+ORD-1647,2024-01-22 15:00:00,Latin America,Food,Cereal,10,16.69,Home Office
+ORD-1648,2023-07-26 14:00:00,North America,Garments,Sneakers,6,109.6,Corporate
+ORD-1649,2023-04-23 12:00:00,Middle East,Electronics,Headphones,8,38.4,Corporate
+ORD-1650,2024-01-17 03:00:00,Latin America,Food,Milk,6,1100.21,Consumer
+ORD-1651,2023-10-20 03:00:00,Asia-Pacific,Food,Snacks,4,681.36,Consumer
+ORD-1652,2023-04-24 07:00:00,Middle East,Food,Cereal,5,809.71,Corporate
+ORD-1653,2023-02-04 22:00:00,Asia-Pacific,furniture,Bookshelf,5,75.7,Corporate
+ORD-1654,2023-04-16 23:00:00,Middle East,Garments,T-Shirt,2,229.18,Home Office
+ORD-1655,2023-05-31 10:00:00,Asia-Pacific,Health & Beauty,Moisturizer,8,662.87,Consumer
+ORD-1656,2023-11-26 15:00:00,Asia-Pacific,Furniture,Lamp,3,75.56,Home Office
+ORD-1657,2023-10-24 22:00:00,Europe,Beauty,Perfume,9,919.28,Home Office
+ORD-1658,2023-04-28 21:00:00,Middle East,Garments,T-Shirt,2,930.76,Home Office
+ORD-1659,2024-01-06 06:00:00,North America,Food,Coffee,5,747.82,Corporate
+ORD-1660,2023-09-20 16:00:00,Middle East,Apparel,Jacket,7,1116.65,Consumer
+ORD-1661,2023-06-09 08:00:00,Middle East,furniture,Chair,4,76.3,Home Office
+ORD-1662,2023-02-12 16:00:00,North America,Health & Beauty,Lipstick,2,362.6,Consumer
+ORD-1663,2023-07-12 21:00:00,North America,Groceries,Cereal,5,402.46,Consumer
+ORD-1664,2023-04-27 03:00:00,Asia-Pacific,Apparel,T-Shirt,9,551.77,Corporate
+ORD-1665,2023-09-30 06:00:00,Middle East,Furniture,Sofa,9,88.48,Home Office
+ORD-1666,2023-03-10 14:00:00,Middle East,Health & Beauty,Moisturizer,1,1187.6,Corporate
+ORD-1667,2023-11-07 08:00:00,Middle East,Furniture,Chair,4,724.25,Consumer
+ORD-1668,2023-05-26 13:00:00,Middle East,Health & Beauty,Perfume,2,113.5,Consumer
+ORD-1669,2023-03-23 10:00:00,Asia-Pacific,Garments,Jacket,2,530.31,Consumer
+ORD-1670,2023-11-19 08:00:00,Asia-Pacific,Health & Beauty,Moisturizer,8,274.41,Home Office
+ORD-1671,2023-10-22 05:00:00,Europe,furniture,Bookshelf,4,735.83,Corporate
+ORD-1672,2023-08-30 08:00:00,Asia-Pacific,electronics,Tablet,6,843.83,Consumer
+ORD-1673,2023-05-01 08:00:00,Latin America,Electronics,Headphones,10,230.11,Consumer
+ORD-1674,2023-07-02 19:00:00,Latin America,electronics,Headphones,6,,Corporate
+ORD-1675,2023-10-23 20:00:00,Latin America,Clothing,Jeans,1,667.47,Corporate
+ORD-1676,2023-01-31 14:00:00,North America,Furniture,Chair,5,378.9,Consumer
+ORD-1677,2023-05-07 14:00:00,North America,Furniture,Sofa,10,118.41,Home Office
+ORD-1678,2024-01-11 09:00:00,Asia-Pacific,Health & Beauty,Lipstick,5,810.41,Home Office
+ORD-1679,2023-11-13 11:00:00,Middle East,ELECTRONICS,Smartwatch,10,503.56,Corporate
+ORD-1680,2023-09-10 22:00:00,Asia-Pacific,ELECTRONICS,Tablet,6,879.4,Home Office
+ORD-1681,2023-04-06 05:00:00,North America,Food,Pasta,3,593.14,Home Office
+ORD-1682,2023-02-21 22:00:00,Latin America,Furniture,Chair,7,53.94,Home Office
+ORD-1683,2023-09-21 00:00:00,Middle East,Clothing,T-Shirt,9,218.02,Home Office
+ORD-1684,2023-01-17 07:00:00,Asia-Pacific,Beauty,Lipstick,8,813.21,Corporate
+ORD-1685,2023-02-21 23:00:00,North America,furniture,Sofa,3,,Consumer
+ORD-1686,2023-08-09 02:00:00,Latin America,Electronics,Tablet,6,78.26,Home Office
+ORD-1687,2024-01-31 12:00:00,Asia-Pacific,Clothing,T-Shirt,4,1110.19,Consumer
+ORD-1688,2023-08-02 03:00:00,Europe,Apparel,T-Shirt,7,1184.43,Consumer
+ORD-1689,2023-09-25 14:00:00,Middle East,furniture,Chair,9,674.24,Corporate
+ORD-1690,2023-09-10 23:00:00,Middle East,electronics,Smartwatch,10,253.91,Consumer
+ORD-1691,2024-02-05 03:00:00,Asia-Pacific,furniture,Desk,3,782.63,Home Office
+ORD-1692,2023-04-19 05:00:00,Middle East,Beauty,Shampoo,1,98.76,Home Office
+ORD-1693,2023-11-17 05:00:00,Europe,Food,Cereal,8,67.94,Home Office
+ORD-1694,2023-12-19 15:00:00,Latin America,Clothing,Jacket,8,534.64,Home Office
+ORD-1695,2023-10-15 03:00:00,Middle East,Beauty,Moisturizer,2,795.47,Home Office
+ORD-1696,2023-09-14 17:00:00,Europe,Apparel,T-Shirt,6,222.4,Consumer
+ORD-1697,2023-08-13 11:00:00,Europe,Health & Beauty,Lipstick,7,977.93,Consumer
+ORD-1698,2023-06-04 07:00:00,North America,Apparel,Sneakers,2,720.49,Corporate
+ORD-1699,2023-12-27 09:00:00,Latin America,Groceries,Snacks,8,190.13,Home Office
+ORD-1700,2023-02-26 03:00:00,Middle East,Electronics,Smartphone,7,637.08,Home Office
+ORD-1701,2023-01-04 23:00:00,North America,Apparel,Dress,1,1157.21,Consumer
+ORD-1702,2023-03-21 03:00:00,Middle East,Beauty,Moisturizer,10,1065.52,Home Office
+ORD-1703,2023-10-21 08:00:00,Middle East,ELECTRONICS,Smartphone,4,824.13,Corporate
+ORD-1704,2023-07-12 16:00:00,Latin America,Beauty,Sunscreen,10,49.04,Home Office
+ORD-1705,2023-01-08 23:00:00,Asia-Pacific,electronics,Smartphone,8,501.58,Home Office
+ORD-1706,2023-10-20 23:00:00,Middle East,Groceries,Coffee,4,705.06,Home Office
+ORD-1707,2023-10-30 19:00:00,North America,electronics,Smartphone,6,393.87,Consumer
+ORD-1708,2023-02-07 05:00:00,Middle East,Health & Beauty,Moisturizer,5,521.76,Corporate
+ORD-1709,2023-12-06 16:00:00,Europe,Food,Coffee,8,21.81,Home Office
+ORD-1710,2023-05-27 03:00:00,Europe,Health & Beauty,Shampoo,9,276.69,Consumer
+ORD-1711,2023-02-05 06:00:00,Europe,ELECTRONICS,Tablet,5,549.62,Corporate
+ORD-1712,2023-01-18 14:00:00,North America,Beauty,Perfume,4,1001.98,Home Office
+ORD-1713,2023-12-14 12:00:00,Europe,Electronics,Smartwatch,8,885.01,Corporate
+ORD-1714,2023-02-23 13:00:00,Middle East,Food,Cereal,9,427.22,Consumer
+ORD-1715,2023-12-16 05:00:00,Asia-Pacific,Electronics,Smartwatch,7,460.29,Consumer
+ORD-1716,2023-12-15 18:00:00,Asia-Pacific,Furniture,Chair,8,571.84,Consumer
+ORD-1717,2023-10-05 20:00:00,Latin America,Food,Pasta,9,518.78,Home Office
+ORD-1718,2023-03-06 19:00:00,Asia-Pacific,Beauty,Moisturizer,5,163.31,Corporate
+ORD-1719,2023-08-14 20:00:00,Europe,electronics,Headphones,9,210.52,Home Office
+ORD-1720,2023-10-26 06:00:00,Latin America,Electronics,Smartwatch,10,291.68,Corporate
+ORD-1721,2023-09-30 04:00:00,Middle East,Electronics,Tablet,1,938.27,Home Office
+ORD-1722,2023-01-30 06:00:00,Asia-Pacific,,Moisturizer,3,152.28,Consumer
+ORD-1723,2023-01-11 00:00:00,Latin America,Health & Beauty,Perfume,7,492.21,Home Office
+ORD-1724,2023-09-26 06:00:00,Europe,furniture,Lamp,2,537.55,Consumer
+ORD-1725,2023-05-20 09:00:00,Latin America,Furniture,Sofa,7,843.22,Corporate
+ORD-1726,2023-10-01 02:00:00,Middle East,Electronics,Tablet,7,803.1,Corporate
+ORD-1727,2023-02-14 16:00:00,Middle East,Electronics,Laptop,9,1150.32,Corporate
+ORD-1728,2024-01-17 03:00:00,North America,ELECTRONICS,Smartwatch,6,1038.26,Consumer
+ORD-1729,2024-01-18 20:00:00,Middle East,Furniture,Desk,7,587.17,Corporate
+ORD-1730,2023-04-13 02:00:00,Middle East,Clothing,Jeans,7,171.09,Corporate
+ORD-1731,2024-02-01 19:00:00,Middle East,furniture,Sofa,3,735.9,Consumer
+ORD-1732,2023-11-25 15:00:00,Asia-Pacific,furniture,Lamp,5,345.56,Home Office
+ORD-1733,2023-03-10 00:00:00,Latin America,ELECTRONICS,Smartphone,3,248.82,Corporate
+ORD-1734,2023-01-18 13:00:00,Europe,furniture,Desk,10,50.09,Consumer
+ORD-1735,2023-07-11 15:00:00,Asia-Pacific,Beauty,Lipstick,10,948.75,Home Office
+ORD-1736,2023-11-18 05:00:00,Europe,Furniture,Bookshelf,9,672.93,Corporate
+ORD-1737,2023-05-01 23:00:00,North America,Beauty,Perfume,10,357.17,Home Office
+ORD-1738,2023-11-25 00:00:00,Europe,ELECTRONICS,Smartphone,2,318.42,Consumer
+ORD-1739,2023-03-17 11:00:00,North America,Electronics,Smartphone,1,1049.41,Corporate
+ORD-1740,2023-01-13 09:00:00,Asia-Pacific,electronics,Laptop,6,1164.31,Home Office
+ORD-1741,2023-10-13 21:00:00,Middle East,Beauty,Moisturizer,1,861.36,Corporate
+ORD-1742,2023-05-12 17:00:00,North America,Furniture,Sofa,8,235.33,Corporate
+ORD-1743,2023-02-23 21:00:00,North America,Apparel,Sneakers,4,722.02,Home Office
+ORD-1744,2023-01-09 21:00:00,Europe,Groceries,Pasta,7,1181.9,Consumer
+ORD-1745,2023-10-22 06:00:00,Asia-Pacific,Beauty,Moisturizer,3,1177.96,Consumer
+ORD-1746,2023-11-16 09:00:00,North America,furniture,Chair,9,1004.14,Consumer
+ORD-1747,2023-03-22 06:00:00,Asia-Pacific,Groceries,Snacks,7,387.48,Consumer
+ORD-1748,2024-02-01 14:00:00,Middle East,Furniture,Lamp,9,653.02,Consumer
+ORD-1749,2023-03-31 05:00:00,Latin America,Garments,Dress,2,650.17,Corporate
+ORD-1750,2023-06-27 21:00:00,Europe,Groceries,Snacks,7,693.32,Consumer
+ORD-1751,2023-06-28 19:00:00,Latin America,Food,Coffee,9,804.64,Corporate
+ORD-1752,2023-02-04 12:00:00,Europe,Garments,Jeans,10,1127.66,Consumer
+ORD-1753,2024-01-04 05:00:00,Europe,Garments,Sneakers,6,442.69,Consumer
+ORD-1754,2024-01-26 07:00:00,Europe,Clothing,T-Shirt,7,332.79,Home Office
+ORD-1755,2023-03-31 21:00:00,Europe,Furniture,Lamp,4,531.05,Corporate
+ORD-1756,2023-07-31 08:00:00,Europe,Beauty,Lipstick,6,197.44,Home Office
+ORD-1757,2023-04-06 08:00:00,Latin America,furniture,Sofa,1,477.01,Home Office
+ORD-1758,2023-10-09 20:00:00,Latin America,electronics,Tablet,8,709.46,Corporate
+ORD-1759,2023-03-07 21:00:00,Asia-Pacific,Food,Cereal,4,150.88,Corporate
+ORD-1760,2023-03-20 00:00:00,Middle East,Health & Beauty,Perfume,5,1102.54,Corporate
+ORD-1761,2023-10-27 12:00:00,Europe,Clothing,Sneakers,8,61.35,Corporate
+ORD-1762,2023-06-30 00:00:00,Latin America,Electronics,Laptop,6,1036.28,Corporate
+ORD-1763,2023-04-03 14:00:00,North America,Beauty,Shampoo,8,1093.26,Consumer
+ORD-1764,2023-08-10 16:00:00,,Apparel,Dress,1,562.14,Home Office
+ORD-1765,2023-03-05 07:00:00,Europe,Food,Coffee,6,228.19,Consumer
+ORD-1766,2023-01-16 03:00:00,Latin America,,Headphones,6,614.69,Home Office
+ORD-1767,2023-03-08 01:00:00,Latin America,Beauty,Sunscreen,2,427.0,Home Office
+ORD-1768,2023-01-01 03:00:00,Middle East,ELECTRONICS,Smartwatch,4,88.56,Home Office
+ORD-1769,2024-01-20 09:00:00,Europe,Apparel,T-Shirt,7,1086.4,Consumer
+ORD-1770,2023-01-10 02:00:00,North America,Health & Beauty,Perfume,1,307.94,Consumer
+ORD-1771,2024-01-27 21:00:00,North America,Furniture,Desk,10,318.53,Corporate
+ORD-1772,2023-03-07 14:00:00,Europe,Health & Beauty,Lipstick,6,419.83,Home Office
+ORD-1773,2023-12-30 16:00:00,Europe,furniture,Chair,8,140.99,Consumer
+ORD-1774,2023-05-31 09:00:00,Asia-Pacific,Beauty,Shampoo,8,400.0,Consumer
+ORD-1775,2023-08-18 14:00:00,Asia-Pacific,Beauty,Lipstick,10,299.75,Corporate
+ORD-1776,2024-01-12 16:00:00,Asia-Pacific,Garments,T-Shirt,7,1147.44,Consumer
+ORD-1777,2023-12-17 17:00:00,,ELECTRONICS,Laptop,6,271.01,Corporate
+ORD-1778,2023-03-25 11:00:00,Asia-Pacific,Food,Coffee,1,,Corporate
+ORD-1779,2023-10-24 10:00:00,Europe,Health & Beauty,Shampoo,10,414.9,Consumer
+ORD-1780,2023-01-27 19:00:00,Europe,Food,Snacks,6,699.82,Home Office
+ORD-1781,2023-01-21 07:00:00,Europe,Furniture,Chair,3,794.81,Corporate
+ORD-1782,2023-07-18 03:00:00,Latin America,furniture,Lamp,2,271.83,Home Office
+ORD-1783,2023-03-10 09:00:00,North America,Beauty,Shampoo,2,37.42,Consumer
+ORD-1784,2023-12-03 04:00:00,Europe,Furniture,Desk,2,189.98,Corporate
+ORD-1785,2024-01-09 20:00:00,North America,Health & Beauty,Perfume,5,1057.89,Consumer
+ORD-1786,2023-02-02 09:00:00,Latin America,Food,Snacks,5,403.48,Corporate
+ORD-1787,2023-07-30 18:00:00,Asia-Pacific,Garments,T-Shirt,1,52.74,Home Office
+ORD-1788,2023-08-02 10:00:00,North America,Beauty,Perfume,7,198.48,Corporate
+ORD-1789,2023-03-27 19:00:00,Latin America,Groceries,Pasta,8,1081.68,Corporate
+ORD-1790,2023-09-21 14:00:00,Latin America,Food,Cereal,7,655.62,Consumer
+ORD-1791,2024-01-20 21:00:00,Europe,Garments,Jeans,2,173.69,Consumer
+ORD-1792,2023-03-01 05:00:00,Middle East,Food,Cereal,1,,Corporate
+ORD-1793,2024-01-12 23:00:00,North America,ELECTRONICS,Tablet,4,304.56,Consumer
+ORD-1794,2023-08-26 17:00:00,North America,ELECTRONICS,Tablet,1,91.94,Consumer
+ORD-1795,2023-11-25 17:00:00,Latin America,Clothing,Jeans,5,1060.51,Home Office
+ORD-1796,2023-12-18 18:00:00,Latin America,Food,Snacks,9,742.49,Consumer
+ORD-1797,2023-01-03 16:00:00,North America,Beauty,Shampoo,8,969.85,Corporate
+ORD-1798,2023-07-19 04:00:00,North America,Food,Cereal,5,720.27,Corporate
+ORD-1799,2023-01-17 21:00:00,Latin America,Garments,Sneakers,6,816.41,Corporate
+ORD-1800,2023-02-22 19:00:00,Europe,Health & Beauty,Lipstick,3,1195.0,Consumer
+ORD-1801,2023-11-08 17:00:00,Asia-Pacific,Electronics,Laptop,10,148.12,Corporate
+ORD-1802,2023-06-24 09:00:00,Europe,Apparel,Dress,8,858.89,Corporate
+ORD-1803,2023-03-07 20:00:00,Latin America,Electronics,Smartwatch,3,261.54,Home Office
+ORD-1804,2023-01-13 17:00:00,Middle East,Clothing,Jacket,4,190.54,Consumer
+ORD-1805,2023-07-20 11:00:00,,Clothing,Dress,2,1070.75,Consumer
+ORD-1806,2023-04-07 19:00:00,,furniture,Desk,1,734.69,Consumer
+ORD-1807,2023-06-28 20:00:00,Middle East,,Sofa,10,1066.87,Consumer
+ORD-1808,2023-09-19 23:00:00,Latin America,Clothing,Sneakers,3,523.76,Consumer
+ORD-1809,2023-10-12 16:00:00,Middle East,Garments,Jeans,4,259.46,Corporate
+ORD-1810,2023-01-29 19:00:00,Asia-Pacific,ELECTRONICS,Smartphone,4,1007.4,Home Office
+ORD-1811,2023-12-30 08:00:00,Europe,Apparel,Dress,2,483.37,Home Office
+ORD-1812,2023-04-30 18:00:00,Middle East,,T-Shirt,7,1171.82,Home Office
+ORD-1813,2023-07-23 15:00:00,North America,Groceries,Milk,6,980.26,Home Office
+ORD-1814,2023-05-13 20:00:00,North America,Clothing,T-Shirt,1,550.25,Consumer
+ORD-1815,2023-04-05 07:00:00,Middle East,Groceries,Snacks,2,312.71,Consumer
+ORD-1816,2023-03-05 22:00:00,Latin America,Groceries,Milk,4,946.66,Home Office
+ORD-1817,2023-04-17 15:00:00,Europe,Furniture,Chair,6,869.6,Home Office
+ORD-1818,2023-09-29 15:00:00,North America,ELECTRONICS,Tablet,6,541.02,Corporate
+ORD-1819,2023-07-04 07:00:00,Asia-Pacific,Groceries,Cereal,9,542.96,Home Office
+ORD-1820,2023-08-18 04:00:00,Asia-Pacific,Furniture,Chair,5,431.12,Home Office
+ORD-1821,2023-02-01 21:00:00,North America,Clothing,Sneakers,1,370.29,Corporate
+ORD-1822,2023-12-08 11:00:00,Asia-Pacific,Groceries,Coffee,3,323.66,Home Office
+ORD-1823,2023-07-05 20:00:00,Middle East,Food,Cereal,5,298.4,Home Office
+ORD-1824,2023-11-19 10:00:00,North America,Electronics,Smartwatch,10,994.74,Home Office
+ORD-1825,2023-07-09 21:00:00,Asia-Pacific,Electronics,Laptop,1,583.19,Home Office
+ORD-1826,2023-11-02 14:00:00,Middle East,Health & Beauty,Shampoo,3,617.2,Home Office
+ORD-1827,2023-01-28 14:00:00,Latin America,Clothing,Sneakers,3,788.36,Consumer
+ORD-1828,2023-01-18 14:00:00,Latin America,Apparel,T-Shirt,6,111.88,Home Office
+ORD-1829,2023-06-09 22:00:00,Middle East,Beauty,Perfume,4,840.81,Consumer
+ORD-1830,2023-02-12 05:00:00,North America,Furniture,Lamp,2,306.18,Home Office
+ORD-1831,2024-01-20 21:00:00,North America,Electronics,Laptop,1,180.17,Corporate
+ORD-1832,2023-04-24 20:00:00,Europe,ELECTRONICS,Smartwatch,7,759.0,Consumer
+ORD-1833,2023-01-23 14:00:00,Asia-Pacific,Health & Beauty,Moisturizer,6,764.21,Consumer
+ORD-1834,2024-01-12 15:00:00,Latin America,Apparel,Jacket,3,370.81,Consumer
+ORD-1835,2023-01-13 13:00:00,Latin America,Health & Beauty,Lipstick,4,214.71,Consumer
+ORD-1836,2024-01-11 14:00:00,North America,Food,Cereal,7,516.92,Consumer
+ORD-1837,2023-07-26 21:00:00,Europe,Furniture,Desk,6,714.97,Home Office
+ORD-1838,2023-02-13 01:00:00,North America,Electronics,Smartphone,6,192.15,Corporate
+ORD-1839,2023-07-21 13:00:00,Middle East,Groceries,Cereal,10,678.76,Consumer
+ORD-1840,2023-09-07 02:00:00,Europe,Health & Beauty,Sunscreen,9,,Consumer
+ORD-1841,2023-11-19 15:00:00,Europe,Furniture,Lamp,6,271.1,Consumer
+ORD-1842,2023-03-26 15:00:00,North America,Food,Cereal,9,686.04,Consumer
+ORD-1843,2023-12-30 06:00:00,Middle East,Food,Pasta,10,638.83,Corporate
+ORD-1844,2023-03-31 21:00:00,Latin America,Furniture,Bookshelf,1,31.64,Consumer
+ORD-1845,2023-02-12 12:00:00,Latin America,Garments,T-Shirt,4,115.92,Corporate
+ORD-1846,2023-02-25 02:00:00,Middle East,Apparel,Sneakers,1,672.77,Home Office
+ORD-1847,2023-03-06 00:00:00,Europe,furniture,Desk,10,341.83,Home Office
+ORD-1848,2023-08-15 07:00:00,North America,electronics,Laptop,1,741.75,Corporate
+ORD-1849,2023-11-02 21:00:00,Middle East,Health & Beauty,Moisturizer,3,744.78,Home Office
+ORD-1850,2023-05-21 20:00:00,Asia-Pacific,Furniture,Lamp,10,928.07,Consumer
+ORD-1851,2024-01-06 04:00:00,Latin America,Clothing,Sneakers,8,451.93,Corporate
+ORD-1852,2023-02-01 06:00:00,Middle East,Groceries,Cereal,5,310.71,Corporate
+ORD-1853,2023-08-21 11:00:00,Middle East,electronics,Smartphone,1,1094.76,Home Office
+ORD-1854,2023-01-17 11:00:00,Latin America,Groceries,Snacks,5,96.73,Corporate
+ORD-1855,2023-12-03 14:00:00,Asia-Pacific,Clothing,T-Shirt,6,935.27,Consumer
+ORD-1856,2023-10-25 15:00:00,North America,Clothing,Jeans,8,1155.17,Corporate
+ORD-1857,2023-03-28 13:00:00,North America,Health & Beauty,Lipstick,8,1085.98,Corporate
+ORD-1858,2023-02-09 00:00:00,Latin America,Electronics,Smartwatch,4,918.59,Corporate
+ORD-1859,2023-10-18 07:00:00,Latin America,Food,Cereal,1,185.8,Home Office
+ORD-1860,2023-01-09 17:00:00,Latin America,furniture,Chair,2,356.79,Corporate
+ORD-1861,2023-07-25 14:00:00,Middle East,Food,Snacks,4,454.78,Home Office
+ORD-1862,2023-03-06 15:00:00,Latin America,Health & Beauty,Shampoo,8,730.71,Consumer
+ORD-1863,2023-05-02 23:00:00,Europe,Health & Beauty,Shampoo,10,579.43,Home Office
+ORD-1864,2023-10-18 08:00:00,North America,electronics,Tablet,10,482.7,Consumer
+ORD-1865,2024-02-04 18:00:00,Middle East,Furniture,Lamp,3,569.63,Home Office
+ORD-1866,2023-07-25 18:00:00,Latin America,Garments,Jeans,3,553.72,Consumer
+ORD-1867,2023-10-18 08:00:00,Middle East,ELECTRONICS,Smartwatch,6,1138.97,Corporate
+ORD-1868,2023-04-01 00:00:00,Latin America,Beauty,Shampoo,5,669.02,Consumer
+ORD-1869,2023-01-21 08:00:00,North America,Groceries,Pasta,1,234.92,Consumer
+ORD-1870,2023-05-08 14:00:00,Latin America,Health & Beauty,Sunscreen,9,328.01,Consumer
+ORD-1871,2023-06-01 23:00:00,North America,Garments,T-Shirt,7,1177.61,Consumer
+ORD-1872,2023-10-10 21:00:00,Middle East,Health & Beauty,Shampoo,3,608.02,Corporate
+ORD-1873,2023-11-18 11:00:00,North America,Groceries,Milk,7,134.4,Consumer
+ORD-1874,2024-02-05 14:00:00,North America,Health & Beauty,Moisturizer,2,271.51,Home Office
+ORD-1875,2023-01-02 00:00:00,Asia-Pacific,Food,Coffee,7,445.18,Corporate
+ORD-1876,2023-08-18 23:00:00,Latin America,Beauty,Lipstick,6,472.25,Corporate
+ORD-1877,2023-08-07 10:00:00,Asia-Pacific,Beauty,Moisturizer,4,537.8,Consumer
+ORD-1878,2024-01-12 14:00:00,Middle East,,Desk,5,19.97,Consumer
+ORD-1879,2023-11-17 21:00:00,North America,Furniture,Chair,9,447.24,Consumer
+ORD-1880,2023-07-20 16:00:00,Europe,Apparel,Dress,6,434.19,Home Office
+ORD-1881,2023-12-29 15:00:00,,Clothing,Dress,6,468.07,Consumer
+ORD-1882,2023-04-21 14:00:00,Europe,ELECTRONICS,Tablet,2,954.81,Home Office
+ORD-1883,2023-10-18 17:00:00,Asia-Pacific,Apparel,Dress,3,402.68,Consumer
+ORD-1884,2023-06-26 05:00:00,Latin America,Beauty,Shampoo,9,227.6,Home Office
+ORD-1885,2023-06-06 13:00:00,Asia-Pacific,Health & Beauty,Moisturizer,5,91.79,Home Office
+ORD-1886,2023-04-02 06:00:00,Latin America,Beauty,Perfume,9,,Consumer
+ORD-1887,2023-01-27 22:00:00,Asia-Pacific,ELECTRONICS,Headphones,7,209.1,Home Office
+ORD-1888,2023-07-28 12:00:00,Latin America,ELECTRONICS,Smartwatch,5,938.7,Home Office
+ORD-1889,2023-10-10 13:00:00,Middle East,Groceries,Snacks,10,582.1,Consumer
+ORD-1890,2023-09-14 16:00:00,Latin America,Beauty,Lipstick,1,1023.64,Corporate
+ORD-1891,2023-12-20 21:00:00,Asia-Pacific,Clothing,T-Shirt,2,833.46,Consumer
+ORD-1892,2023-05-02 13:00:00,Europe,Health & Beauty,Sunscreen,2,51.66,Consumer
+ORD-1893,2023-03-09 21:00:00,Europe,furniture,Chair,8,668.16,Consumer
+ORD-1894,2023-07-14 21:00:00,Middle East,electronics,Tablet,2,746.73,Home Office
+ORD-1895,2023-12-02 12:00:00,Middle East,electronics,Laptop,8,505.76,Home Office
+ORD-1896,2023-12-29 08:00:00,Middle East,electronics,Smartphone,3,657.31,Corporate
+ORD-1897,2023-06-13 11:00:00,Asia-Pacific,Clothing,Dress,4,257.98,Corporate
+ORD-1898,2023-01-02 15:00:00,Europe,Apparel,T-Shirt,8,956.82,Consumer
+ORD-1899,2023-09-06 16:00:00,North America,ELECTRONICS,Laptop,10,,Corporate
+ORD-1900,2023-06-21 21:00:00,Europe,furniture,Sofa,1,408.83,Consumer
+ORD-1901,2023-06-13 14:00:00,Europe,Apparel,Sneakers,1,469.26,Corporate
+ORD-1902,2024-01-26 10:00:00,Latin America,Beauty,Shampoo,3,29.47,Home Office
+ORD-1903,2023-06-05 01:00:00,Europe,Beauty,Shampoo,10,166.67,Consumer
+ORD-1904,2023-07-04 05:00:00,Latin America,furniture,Bookshelf,7,1090.95,Home Office
+ORD-1905,2024-01-04 12:00:00,Europe,Garments,Jeans,4,375.64,Corporate
+ORD-1906,2023-04-24 05:00:00,Latin America,ELECTRONICS,Laptop,9,391.58,Consumer
+ORD-1907,2023-11-05 18:00:00,North America,Furniture,Bookshelf,9,453.25,Corporate
+ORD-1908,2023-08-20 16:00:00,North America,furniture,Desk,2,34.22,Home Office
+ORD-1909,2023-11-09 23:00:00,North America,Beauty,Shampoo,3,617.53,Corporate
+ORD-1910,2023-09-24 16:00:00,Latin America,Groceries,Cereal,7,1184.57,Consumer
+ORD-1911,2023-09-17 23:00:00,Middle East,furniture,Sofa,6,377.58,Home Office
+ORD-1912,2024-02-03 14:00:00,Europe,Food,Pasta,4,1081.27,Corporate
+ORD-1913,2024-01-21 06:00:00,Latin America,Electronics,Laptop,1,1046.49,Consumer
+ORD-1914,2024-01-13 11:00:00,Europe,Apparel,T-Shirt,8,1087.41,Home Office
+ORD-1915,2023-07-25 10:00:00,Asia-Pacific,Health & Beauty,Perfume,6,1126.48,Consumer
+ORD-1916,2023-02-22 20:00:00,Asia-Pacific,Groceries,Milk,2,71.45,Corporate
+ORD-1917,2023-06-26 02:00:00,Europe,ELECTRONICS,Smartphone,4,411.59,Corporate
+ORD-1918,2023-11-13 14:00:00,Europe,ELECTRONICS,Laptop,2,119.68,Consumer
+ORD-1919,2023-09-18 22:00:00,Asia-Pacific,electronics,Smartwatch,6,789.28,Corporate
+ORD-1920,2023-12-18 09:00:00,North America,Electronics,Smartwatch,3,1106.36,Corporate
+ORD-1921,2023-05-19 17:00:00,Latin America,ELECTRONICS,Smartphone,6,487.7,Home Office
+ORD-1922,2023-01-14 03:00:00,Europe,Food,Snacks,8,1164.31,Home Office
+ORD-1923,2023-08-01 15:00:00,Middle East,electronics,Laptop,7,646.34,Home Office
+ORD-1924,2023-07-30 23:00:00,Middle East,Electronics,Smartphone,4,197.14,Corporate
+ORD-1925,2023-11-16 10:00:00,Middle East,Apparel,Dress,3,520.97,Home Office
+ORD-1926,2023-11-21 16:00:00,Latin America,furniture,Chair,7,245.49,Home Office
+ORD-1927,2023-07-19 19:00:00,Latin America,Health & Beauty,Lipstick,10,1060.13,Corporate
+ORD-1928,2023-06-26 19:00:00,North America,Furniture,Bookshelf,2,266.45,Consumer
+ORD-1929,2023-06-24 10:00:00,North America,Beauty,Moisturizer,1,322.43,Corporate
+ORD-1930,2023-10-04 17:00:00,Latin America,Garments,T-Shirt,9,902.54,Corporate
+ORD-1931,2023-10-04 02:00:00,Middle East,furniture,Desk,6,883.03,Consumer
+ORD-1932,2023-12-15 02:00:00,,Apparel,Jacket,10,104.39,Home Office
+ORD-1933,2023-05-11 08:00:00,Middle East,,Coffee,7,710.05,Consumer
+ORD-1934,2023-03-09 15:00:00,Europe,Electronics,Headphones,4,612.06,Home Office
+ORD-1935,2023-12-18 05:00:00,Middle East,Health & Beauty,Moisturizer,4,544.66,Corporate
+ORD-1936,2023-07-27 03:00:00,Asia-Pacific,Food,Cereal,9,415.39,Consumer
+ORD-1937,2023-07-23 00:00:00,Asia-Pacific,Furniture,Desk,7,452.28,Home Office
+ORD-1938,2023-04-13 05:00:00,Europe,ELECTRONICS,Tablet,7,754.62,Corporate
+ORD-1939,2023-06-01 01:00:00,Latin America,Health & Beauty,Shampoo,2,177.89,Home Office
+ORD-1940,2024-01-17 16:00:00,Middle East,Food,Milk,7,295.12,Home Office
+ORD-1941,2023-12-01 22:00:00,Latin America,Beauty,Shampoo,4,1070.36,Corporate
+ORD-1942,2023-10-28 01:00:00,Europe,furniture,Lamp,2,735.09,Corporate
+ORD-1943,2023-06-03 03:00:00,Europe,electronics,Headphones,7,115.22,Home Office
+ORD-1944,2023-12-22 16:00:00,Asia-Pacific,ELECTRONICS,Headphones,3,941.49,Corporate
+ORD-1945,2023-04-12 05:00:00,Asia-Pacific,Clothing,Jeans,2,207.25,Consumer
+ORD-1946,2023-07-03 05:00:00,North America,Health & Beauty,Shampoo,7,743.63,Corporate
+ORD-1947,2023-01-31 14:00:00,Europe,Food,Cereal,3,950.53,Home Office
+ORD-1948,2024-02-03 22:00:00,Europe,Food,Milk,5,830.11,Consumer
+ORD-1949,2023-07-04 14:00:00,Europe,Garments,Dress,9,1115.83,Consumer
+ORD-1950,2024-01-01 21:00:00,North America,Beauty,Moisturizer,3,680.13,Consumer
+ORD-1951,2023-03-16 17:00:00,Middle East,Groceries,Snacks,1,326.24,Corporate
+ORD-1952,2023-06-26 19:00:00,Asia-Pacific,Beauty,Sunscreen,4,1195.76,Consumer
+ORD-1953,2023-05-22 23:00:00,Middle East,Beauty,Sunscreen,6,341.09,Corporate
+ORD-1954,2023-02-28 05:00:00,Middle East,Apparel,T-Shirt,7,1085.65,Consumer
+ORD-1955,2023-05-09 00:00:00,Latin America,ELECTRONICS,Tablet,10,539.51,Corporate
+ORD-1956,2023-10-14 22:00:00,North America,Health & Beauty,Lipstick,10,800.26,Consumer
+ORD-1957,2023-08-10 07:00:00,Middle East,Apparel,Jeans,6,34.04,Home Office
+ORD-1958,2023-10-09 17:00:00,,Groceries,Snacks,2,76.55,Corporate
+ORD-1959,2023-06-30 15:00:00,North America,furniture,Desk,8,470.13,Consumer
+ORD-1960,2023-06-17 20:00:00,North America,Health & Beauty,Sunscreen,9,652.07,Home Office
+ORD-1961,2023-02-15 10:00:00,Asia-Pacific,electronics,Tablet,5,1189.17,Corporate
+ORD-1962,2023-12-02 01:00:00,Asia-Pacific,Food,Pasta,5,453.68,Consumer
+ORD-1963,2023-08-05 22:00:00,Asia-Pacific,Furniture,Bookshelf,2,295.03,Home Office
+ORD-1964,2023-03-10 07:00:00,Latin America,Beauty,Sunscreen,4,43.24,Consumer
+ORD-1965,2023-11-13 04:00:00,Middle East,Health & Beauty,Shampoo,9,691.87,Corporate
+ORD-1966,2023-01-25 04:00:00,Asia-Pacific,Furniture,Bookshelf,4,354.74,Consumer
+ORD-1967,2024-01-24 03:00:00,Asia-Pacific,Garments,Jacket,10,277.1,Corporate
+ORD-1968,2023-01-04 10:00:00,Middle East,ELECTRONICS,Smartphone,8,952.56,Corporate
+ORD-1969,2023-10-02 19:00:00,Middle East,Beauty,Lipstick,2,1112.9,Corporate
+ORD-1970,2023-05-26 04:00:00,North America,Beauty,Moisturizer,6,861.99,Home Office
+ORD-1971,2024-01-22 16:00:00,Asia-Pacific,Food,Pasta,3,1141.7,Home Office
+ORD-1972,2023-04-30 22:00:00,Middle East,Groceries,Coffee,7,742.52,Corporate
+ORD-1973,2023-01-02 17:00:00,Europe,Apparel,Jeans,10,176.96,Home Office
+ORD-1974,2023-09-16 01:00:00,Latin America,Electronics,Smartphone,6,941.46,Home Office
+ORD-1975,2023-02-25 22:00:00,North America,Food,Cereal,3,887.59,Home Office
+ORD-1976,2023-01-02 19:00:00,Europe,Electronics,Tablet,3,53.84,Corporate
+ORD-1977,2023-12-29 07:00:00,Middle East,ELECTRONICS,Laptop,5,116.42,Corporate
+ORD-1978,2023-09-08 02:00:00,Middle East,Groceries,Pasta,5,724.47,Corporate
+ORD-1979,2023-05-25 21:00:00,North America,Apparel,Sneakers,3,862.2,Consumer
+ORD-1980,2023-09-06 03:00:00,Latin America,Furniture,Lamp,10,507.9,Consumer
+ORD-1981,2023-05-24 00:00:00,Latin America,Furniture,Bookshelf,5,145.47,Consumer
+ORD-1982,2023-08-23 17:00:00,Latin America,furniture,Sofa,5,81.66,Home Office
+ORD-1983,2023-09-11 15:00:00,Middle East,Furniture,Desk,3,1072.72,Consumer
+ORD-1984,2023-08-21 17:00:00,Latin America,Food,Coffee,2,797.22,Consumer
+ORD-1985,2023-01-13 19:00:00,Europe,ELECTRONICS,Headphones,2,26.68,Home Office
+ORD-1986,2023-05-27 15:00:00,North America,Food,Snacks,2,665.26,Corporate
+ORD-1987,2023-09-25 21:00:00,Asia-Pacific,Electronics,Smartwatch,1,865.62,Consumer
+ORD-1988,2023-06-17 11:00:00,Middle East,Food,Coffee,10,857.72,Home Office
+ORD-1989,2023-12-04 17:00:00,Asia-Pacific,Beauty,Lipstick,5,671.51,Home Office
+ORD-1990,2023-09-10 07:00:00,North America,electronics,Laptop,7,1059.31,Corporate
+ORD-1991,2023-10-08 06:00:00,Middle East,Groceries,Pasta,9,307.81,Corporate
+ORD-1992,2023-07-25 01:00:00,North America,Clothing,Jeans,2,178.41,Home Office
+ORD-1993,2023-05-07 11:00:00,North America,Garments,Dress,2,985.59,Consumer
+ORD-1994,2023-11-28 15:00:00,Latin America,furniture,Desk,3,538.27,Consumer
+ORD-1995,2023-07-04 02:00:00,Middle East,Health & Beauty,Perfume,1,46.73,Consumer
+ORD-1996,2023-05-11 22:00:00,North America,ELECTRONICS,Tablet,3,1076.78,Home Office
+ORD-1997,2023-06-02 08:00:00,Europe,Electronics,Tablet,2,935.12,Consumer
+ORD-1998,2023-02-01 12:00:00,Europe,Electronics,Laptop,8,220.7,Corporate
+ORD-1999,2024-01-29 13:00:00,Asia-Pacific,Health & Beauty,Shampoo,7,1024.98,Home Office
+ORD-1359,2023-07-26 05:00:00,Asia-Pacific,Food,Snacks,3,592.98,Corporate
+ORD-1249,2023-11-13 15:00:00,Latin America,furniture,Sofa,3,377.22,Corporate
+ORD-1993,2023-05-07 11:00:00,North America,Garments,Dress,2,985.59,Consumer
+ORD-1641,2023-07-31 00:00:00,Europe,Furniture,Chair,4,821.29,Consumer
+ORD-1742,2023-05-12 17:00:00,North America,Furniture,Sofa,8,235.33,Corporate
+ORD-1831,2024-01-20 21:00:00,North America,Electronics,Laptop,1,180.17,Corporate
+ORD-1535,2023-12-07 10:00:00,North America,Food,Cereal,4,543.22,Corporate
+ORD-1083,2023-04-19 13:00:00,Europe,Health & Beauty,Perfume,1,306.9,Corporate
+ORD-1017,2023-01-20 00:00:00,Asia-Pacific,Beauty,Lipstick,9,679.0,Home Office
+ORD-1370,2023-12-30 01:00:00,Asia-Pacific,Electronics,Laptop,8,585.3,Home Office
